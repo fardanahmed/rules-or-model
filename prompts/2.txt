@@ -1,0 +1,9 @@
+You get the text of a shop receipt, line by line. Answer in JSON with two things.
+
+items: what was bought, in the order of the receipt.
+- name: the words of the product as written. Leave out how many were bought: "2 TEA 10.000" and "TEA x2 10.000" are both "TEA".
+- price: only the last amount of that line, as written. "2 5.000 10.000" has the price "10.000".
+- A name can go on in the next line.
+- Not an item: subtotal, total, tax, service, discount, rounding, cash, card, change, the number of items.
+
+total: the amount that had to be paid, after tax and discount. Not the cash that was given. null if the receipt doesn't say it.

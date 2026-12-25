@@ -32,7 +32,9 @@ class All(unittest.TestCase):
     def test_the_score_counts_what_is_made_up(self):
         truth = {'total': 70000, 'items': [{'name': 'Choco Devil', 'price': 63636}]}
         got = {'total': 70000, 'items': [{'name': 'CHOCO DEVIL', 'price': 63636}, {'name': 'Tea', 'price': 1}]}
-        self.assertEqual(score(got, truth), {'total': True, 'right': 1, 'missed': 0, 'wrong': 1, 'whole': False})
+        self.assertEqual(score(got, truth), {'total right': True, 'total wrong': False, 'total missing': False, 'right': 1, 'missed': 0, 'wrong': 1, 'whole': False})
+        self.assertTrue(score({**got, 'total': None}, truth)['total missing'])
+        self.assertTrue(score({**got, 'total': 1}, truth)['total wrong'])
 
     def test_a_made_up_answer_is_asked_again_and_then_goes_to_a_person(self):
         self.assertEqual(model.faults(GOOD, RECEIPT)[1], [])

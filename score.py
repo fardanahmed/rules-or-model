@@ -11,7 +11,9 @@ def score(found, truth):
     ours, theirs = Counter(map(key, found['items'])), Counter(map(key, truth['items']))
     right = (ours & theirs).total()
     return {
-        'total': truth['total'] is not None and found['total'] == truth['total'],
+        'total right': found['total'] == truth['total'],
+        'total wrong': found['total'] not in (None, truth['total']),
+        'total missing': found['total'] is None and truth['total'] is not None,
         'right': right,
         'missed': theirs.total() - right,
         'wrong': ours.total() - right,
@@ -22,4 +24,8 @@ def score(found, truth):
 def table(scores):
     n = len(scores)
     add = lambda name: sum(one[name] for one in scores)
-    return f"totals right {add('total')} of {n}, items right {add('right')}, missed {add('missed')}, wrong {add('wrong')}, whole receipt right {add('whole')} of {n}"
+    return (
+        f"totals: {add('total right')} right, {add('total wrong')} wrong, {add('total missing')} missing, of {n} | "
+        f"items: {add('right')} right, {add('wrong')} wrong, {add('missed')} missing, of {add('right') + add('missed')} | "
+        f"whole receipt right: {add('whole')} of {n}"
+    )
