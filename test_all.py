@@ -3,6 +3,7 @@ import unittest
 from unittest import mock
 
 import model
+from person import answer
 from prepare import lines, number
 from rules import read
 from score import score
@@ -46,6 +47,14 @@ class All(unittest.TestCase):
             with mock.patch.object(model, 'ask', side_effect=[bad, bad]) as ask:
                 self.assertTrue(model.read(RECEIPT, '1')['person'])
                 self.assertEqual(ask.call_count, 2)
+
+    def test_a_person_looks_when_the_two_disagree_or_the_check_complains(self):
+        def got(total, whole, person=False, name='Tea'):
+            return {'total': total, 'items': [{'name': name, 'price': 5}], 'person': person, 'score': {'whole': whole}}
+
+        rules = [got(5, True), got(5, False), got(5, True), got(5, True), got(5, True)]
+        other = [got(5, True, name='TEA'), got(5, False), got(6, False), got(5, True, person=True), got(5, False, name='Tee')]
+        self.assertEqual(list(answer({'rules': rules, 'model': other}).values()), [5, 2, 1, 3, 3, 1])
 
 
 if __name__ == '__main__':
