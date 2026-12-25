@@ -1,8 +1,8 @@
 # Rules or model?
 
-You have the text of a shop receipt and want two things from it: the total, and the items with their prices. Do you need a language model for that, or are 35 lines of plain rules enough? I tried both on the same 100 receipts, once, after everything was fixed.
+You have the text of a shop receipt and want two things from it: the total, and the items with their prices. Do you need a language model for that, or are 35 lines of plain rules enough? I tried both on the same 100 receipts, once, when the rules and the instruction for the model were final.
 
-**Result, 26 December 2026: the model is better at the total, the rules are better at the items.**
+**Result, 26 December 2026: the model is better at the total. At the items the rules are a little ahead, and that could be chance.**
 
 | 100 receipts, 246 items | Rules | Model |
 |---|---|---|
@@ -15,11 +15,13 @@ You have the text of a shop receipt and want two things from it: the total, and 
 | Whole receipt right | 50 | 56 |
 | Time for one receipt | 0.1 ms | 12 s, the longest 42 s |
 
-Only the lead with the totals is clear. Two equally good readers would differ that much in 2 of 100 such tests. For the items it is 5 of 100, and for whole receipts 33 of 100, so 56 against 50 proves nothing.
+An item is right when its name and its price are right. A wrong item is a line that is not in the truth, so right and wrong together can be more than 246. A whole receipt is right when the total and all items are.
+
+How sure is that? If both were equally good, luck alone would give a lead like the one with the totals in 2 of 100 tests, like the one with the items in 5 of 100, and like the one with whole receipts in 33 of 100. So 56 against 50 proves nothing.
 
 **What makes this easier than real life:** it is not the photo. People had already picked the lines that matter, without the name and address of the shop, and only a few words are misread.
 
-## Where they differ
+## Three receipts
 
 | Receipt | Truth | Rules | Model |
 |---|---|---|---|
@@ -27,8 +29,8 @@ Only the lead with the totals is clear. Two equally good readers would differ th
 | `ICED TT 20,000 / ICED GT 22,000 / CASH 42,000` | no total | no total | 42000: it takes the cash that was paid |
 | `1 Lemon Tea (L) 25.000 / 1 Extra Jelly Lychee 5.000 / TOTAL 30.000` | 1 item | 2 items | 2 items |
 
-- **When the rules fail, they mostly say nothing. The model nearly always gives an amount.** On the five receipts without a total, the rules left four empty. The model gave an amount for four.
-- The third receipt shows how strict the count is: in the data an extra belongs to the drink above it. Both lose points there. Of the wrong items, 29 of 72 (rules) and 38 of 81 (model) have the right price and another name.
+- **When the rules miss a total, they mostly leave it empty. The model nearly always gives an amount.** On the five receipts without a total, the rules left four empty. The model gave an amount for four.
+- The third receipt shows how strict the count is: in the data the jelly is an extra of the drink above it and no item of its own. Both lose points there. Of the wrong items, 29 of 72 (rules) and 38 of 81 (model) have the right price and another name.
 
 ## Use both, and a person
 
@@ -37,20 +39,20 @@ A person looks at a receipt when the two don't agree. This was decided before th
 | 100 receipts | |
 |---|---|
 | They agree, nobody looks | 44 |
-| of those wrong | 4 |
+| of these 44, the answer is wrong | 4 |
 | They don't agree, a person looks | 56 |
 
-The model's answer is also checked by itself: each name and each amount has to stand on the receipt. If not, it gets one more try, then a person. That caught 1 receipt of 100. Most wrong answers are real words from the receipt in the wrong place.
+The model's answer is also checked without the rules: each name has to stand somewhere in the text, and each amount has to be one of its numbers. If not, the model gets one more try, then a person looks. That caught 1 receipt of 100. It can't catch a real number in the wrong place, such as the cash taken for the total.
 
 ## How it was done
 
 - **Data:** [CORD v2](https://huggingface.co/datasets/naver-clova-ix/cord-v2), receipts from Indonesia. `prepare.py` puts the words back into lines and leaves out what the data says about them.
 - **Rules** (`rules.py`): the total stands beside the word "total", the items stand above it.
-- **Model** (`model.py`): Qwen3-4B, on my own computer with llama.cpp. No account, no fee, and no receipt leaves the computer. It has to answer in a fixed form.
-- **Which receipts for what:** rules and four versions of the instruction were written with the first 20 receipts of the validation part. The other 80 chose the version (`prompts/4.txt`). Then nothing was changed any more, and the 100 receipts of the test part were opened and used once. Before that I had seen how an earlier version of the rules did on all 100 validation receipts, and two more of their texts.
+- **Model** (`model.py`): Qwen3-4B, on my own computer with llama.cpp. No account, no fee, and no receipt leaves the computer. It can only answer in one form: a list of items and a total.
+- **Which receipts for what:** rules and four versions of the instruction were written with the first 20 receipts of the validation part. The other 80 chose the version (`prompts/4.txt`). Then nothing was changed any more, and the 100 receipts of the test part were opened and used once. One thing was not perfect: before the rules were final, I had seen the score of an earlier version on all 100 validation receipts, and the text of two of the 80.
 - **Time:** the graphics card (GTX 1660 Ti) ran at 300 instead of 2,100 MHz. A healthy one is faster.
 
-The wording of the instruction matters as much as the choice of the tool. On the 80 receipts:
+The wording of the instruction changed a lot. On the 80 receipts:
 
 | Version | Items right, of 185 | Items wrong | Totals right, of 80 |
 |---|---|---|---|
