@@ -27,7 +27,7 @@ Only the lead with the totals is clear. Two equally good readers would differ th
 | `ICED TT 20,000 / ICED GT 22,000 / CASH 42,000` | no total | no total | 42000: it takes the cash that was paid |
 | `1 Lemon Tea (L) 25.000 / 1 Extra Jelly Lychee 5.000 / TOTAL 30.000` | 1 item | 2 items | 2 items |
 
-- **When the rules fail, they mostly say nothing. The model never says nothing.** On the five receipts without a total, the rules left four empty. The model gave an amount for four.
+- **When the rules fail, they mostly say nothing. The model nearly always gives an amount.** On the five receipts without a total, the rules left four empty. The model gave an amount for four.
 - The third receipt shows how strict the count is: in the data an extra belongs to the drink above it. Both lose points there. Of the wrong items, 29 of 72 (rules) and 38 of 81 (model) have the right price and another name.
 
 ## Use both, and a person
