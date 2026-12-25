@@ -1,0 +1,21 @@
+You get the text of a shop receipt, line by line. Answer in JSON with two things.
+
+items: what was bought, in the order of the receipt.
+- name: every word and number that belongs to the product, exactly as written, sizes and codes included ("COLA 600ML", "Rice R", "Roll 3pcs"). Only leave out how many were bought.
+- price: the last amount of the item, as written. It can stand one line below the name.
+- Not an item: subtotal, total, tax (PB1, PPN, PAJAK, TAX), NET, service, discount, a line with a minus, rounding, cash, card, change, the number of items.
+
+total: the amount that had to be paid. It stands beside the word TOTAL. Not the cash that was given and not the change. null only if there is no total.
+
+Example. The receipt:
+2 COLA 600ML 14.000
+Fried Rice R
+1 x @ 31.000 31.000
+Member -5.000
+Subtotal 40.000
+PB1 10% 4.000
+2 TOTAL 44.000
+CASH 50.000
+CHANGE 6.000
+The answer:
+{"items": [{"name": "COLA 600ML", "price": "14.000"}, {"name": "Fried Rice R", "price": "31.000"}], "total": "44.000"}
