@@ -1,0 +1,2642 @@
+[
+ {
+  "id": 0,
+  "lines": [
+   "1 REAL GANACHE 16,500",
+   "1 EGG TART 13,000",
+   "1 PIZZA TOAST 16,000",
+   "TOTAL 45,500",
+   "CASH 50,000",
+   "CHANGE 4,500"
+  ],
+  "truth": {
+   "total": 45500,
+   "items": [
+    {
+     "name": "REAL GANACHE",
+     "price": 16500
+    },
+    {
+     "name": "EGG TART",
+     "price": 13000
+    },
+    {
+     "name": "PIZZA TOAST",
+     "price": 16000
+    }
+   ]
+  }
+ },
+ {
+  "id": 1,
+  "lines": [
+   "Kopi Susu Kolonel 1 23.000",
+   "Total 23.000",
+   "Tunai 50.000",
+   "Kembali 27.000"
+  ],
+  "truth": {
+   "total": 23000,
+   "items": [
+    {
+     "name": "Kopi Susu Kolonel",
+     "price": 23000
+    }
+   ]
+  }
+ },
+ {
+  "id": 2,
+  "lines": [
+   "1 S-Ovaltine 20,000 20,000",
+   "50%",
+   "PB1: 1,818",
+   "Subtotal: 18,181",
+   "Total: 20,000",
+   "Cash: 100,000",
+   "CHANGE: 80,000",
+   "10% Tax Included"
+  ],
+  "truth": {
+   "total": 20000,
+   "items": [
+    {
+     "name": "S-Ovaltine 50%",
+     "price": 20000
+    }
+   ]
+  }
+ },
+ {
+  "id": 3,
+  "lines": [
+   "1X M-Caramel Black Tea @28,000 28,000",
+   "70%",
+   "Less Ice",
+   "PB1: 0",
+   "Subtotal: 28,000",
+   "Total: 28,000",
+   "Cash: 28,000",
+   "CHANGE: 0"
+  ],
+  "truth": {
+   "total": 28000,
+   "items": [
+    {
+     "name": "M-Caramel Black Tea",
+     "price": 28000
+    }
+   ]
+  }
+ },
+ {
+  "id": 4,
+  "lines": [
+   "BBQ Chicken 41,000",
+   "1",
+   "1 Sedang 0",
+   "ITEMS: 1 41,000",
+   "Total. 50.000 41,000",
+   "Pay Cash Change :9,000"
+  ],
+  "truth": {
+   "total": 41000,
+   "items": [
+    {
+     "name": "BBQ Chicken",
+     "price": 41000
+    }
+   ]
+  }
+ },
+ {
+  "id": 5,
+  "lines": [
+   "LE MINERAL 8,000",
+   "1.00",
+   "NET1 AMT 7,273",
+   "TAX AMT 727",
+   "TOTAL 8,000",
+   "CASH 8,000"
+  ],
+  "truth": {
+   "total": 8000,
+   "items": [
+    {
+     "name": "LE MINERAL",
+     "price": 8000
+    }
+   ]
+  }
+ },
+ {
+  "id": 6,
+  "lines": [
+   "1 POTATO SAUSAGE BREAD 19,000",
+   "1 OREO GREEN TEA SPREAD 52,000",
+   "1 WHITE CHOCO BANANA SPREAD 52,000",
+   "TOTAL 123,000",
+   "CARD 123,000"
+  ],
+  "truth": {
+   "total": 123000,
+   "items": [
+    {
+     "name": "POTATO SAUSAGE BREAD",
+     "price": 19000
+    },
+    {
+     "name": "OREO GREEN TEA SPREAD",
+     "price": 52000
+    },
+    {
+     "name": "WHITE CHOCO BANANA SPREAD",
+     "price": 52000
+    }
+   ]
+  }
+ },
+ {
+  "id": 7,
+  "lines": [
+   "4 Choco Devil 63,636",
+   "CP 360 Club Card -9,545",
+   "SubTotal: 63,636",
+   "Discount: -9,545",
+   "PB1: 5,409",
+   "Total: 59,500",
+   "cash: 100,000",
+   "40,500",
+   "Change:"
+  ],
+  "truth": {
+   "total": 59500,
+   "items": [
+    {
+     "name": "Choco Devil",
+     "price": 63636
+    }
+   ]
+  }
+ },
+ {
+  "id": 8,
+  "lines": [
+   "3X @6500",
+   "TALAM UNGU 19,500",
+   "DISC ITEM -40.000%",
+   "AMOUNT -7,800",
+   "1X @0",
+   "MIKA KECIL 0",
+   "4.00xITEMs",
+   "SUBTOTAL 11,700",
+   "TOTAL 11,700",
+   "CASH 20,000",
+   "CHANGE 8,300"
+  ],
+  "truth": {
+   "total": 11700,
+   "items": [
+    {
+     "name": "TALAM UNGU",
+     "price": 19500
+    },
+    {
+     "name": "MIKA KECIL",
+     "price": 0
+    }
+   ]
+  }
+ },
+ {
+  "id": 9,
+  "lines": [
+   "1 Tahu Ikan Oma Giok 20,000",
+   "TOTAL 20,000",
+   "CASH 20,000",
+   "CHANGED 0"
+  ],
+  "truth": {
+   "total": 20000,
+   "items": [
+    {
+     "name": "Tahu Ikan Oma Giok",
+     "price": 20000
+    }
+   ]
+  }
+ },
+ {
+  "id": 10,
+  "lines": [
+   "2 Serbu 1 40.000",
+   "2 Choco Peanut Bread 20.000",
+   "TOTAL 60.000",
+   "CASH 60.000",
+   "CHANGED 0"
+  ],
+  "truth": {
+   "total": 60000,
+   "items": [
+    {
+     "name": "Serbu 1",
+     "price": 40000
+    },
+    {
+     "name": "Choco Peanut Bread",
+     "price": 20000
+    }
+   ]
+  }
+ },
+ {
+  "id": 11,
+  "lines": [
+   "Se'I Sapi Sambal Matah ( R ) 1 20.000",
+   "Se'I Sapi Lada Hitam (J) 1 35.000",
+   "Nasi Putih 2 10.000",
+   "Milk Shake Coklat 1 16.000",
+   "Subtotal 81.000",
+   "PB 1 10% 8.100",
+   "Total 89.100",
+   "Kartu 89.100",
+   "Kembali 0"
+  ],
+  "truth": {
+   "total": 89100,
+   "items": [
+    {
+     "name": "Se'I Sapi Sambal Matah ( R )",
+     "price": 20000
+    },
+    {
+     "name": "Se'I Sapi Lada Hitam (J)",
+     "price": 35000
+    },
+    {
+     "name": "Nasi Putih",
+     "price": 10000
+    },
+    {
+     "name": "Milk Shake Coklat",
+     "price": 16000
+    }
+   ]
+  }
+ },
+ {
+  "id": 12,
+  "lines": [
+   "ES KOPI SUSU 4 72.000",
+   "Total 72.000",
+   "GoPay 72.000",
+   "Kembali 0"
+  ],
+  "truth": {
+   "total": 72000,
+   "items": [
+    {
+     "name": "ES KOPI SUSU",
+     "price": 72000
+    }
+   ]
+  }
+ },
+ {
+  "id": 13,
+  "lines": [
+   "1 MINERAL 600 ML 7,727",
+   "1 BULGOGI RICE R 33,636",
+   "Subtotal 41,364",
+   "Tax 4,136",
+   "Total 45,500",
+   "CASH 50,000",
+   "Cash CHANGE -4,500"
+  ],
+  "truth": {
+   "total": 45500,
+   "items": [
+    {
+     "name": "MINERAL 600 ML",
+     "price": 7727
+    },
+    {
+     "name": "BULGOGI RICE R",
+     "price": 33636
+    }
+   ]
+  }
+ },
+ {
+  "id": 14,
+  "lines": [
+   "Arem Arem",
+   "2 x @ 12.000 24.000",
+   "Kroket",
+   "1 x @ 12.000 12.000",
+   "Subtotal Rp 36.000",
+   "Tax (10.0%) Rp 3.600",
+   "Total Rp 39.600",
+   "Other Rp 39.600"
+  ],
+  "truth": {
+   "total": 39600,
+   "items": [
+    {
+     "name": "Arem Arem",
+     "price": 24000
+    },
+    {
+     "name": "Kroket",
+     "price": 12000
+    }
+   ]
+  }
+ },
+ {
+  "id": 15,
+  "lines": [
+   "Arem Arem",
+   "2 12.000 24.000",
+   "Pepenero Pastel",
+   "2 15.000 30.000",
+   "Subtotal Rp 54.000",
+   "Tax (10.0%) Rp 5.400",
+   "Total Rp 59.400",
+   "Cash Rp 100.000",
+   "Change Rp 40.600"
+  ],
+  "truth": {
+   "total": 59400,
+   "items": [
+    {
+     "name": "Arem Arem",
+     "price": 24000
+    },
+    {
+     "name": "Pepenero Pastel",
+     "price": 30000
+    }
+   ]
+  }
+ },
+ {
+  "id": 16,
+  "lines": [
+   "1 20,000",
+   "TT 20,000",
+   "TOTAL 20,000",
+   "CASH 100,000",
+   "CHANGE 80,000"
+  ],
+  "truth": {
+   "total": 20000,
+   "items": [
+    {
+     "name": "TT",
+     "price": 20000
+    }
+   ]
+  }
+ },
+ {
+  "id": 17,
+  "lines": [
+   "LEMONADE 16OZ",
+   "1 20,000 20,000",
+   "SUB TOTAL 20,000",
+   "GRAND TOTAL 20,000",
+   "CASH IDR 100,000",
+   "CHANGE DUE 80.000"
+  ],
+  "truth": {
+   "total": 20000,
+   "items": [
+    {
+     "name": "LEMONADE 16OZ",
+     "price": 20000
+    }
+   ]
+  }
+ },
+ {
+  "id": 18,
+  "lines": [
+   "beef C roll 3pcs",
+   "1 10,000 10,000",
+   "kaya bred",
+   "1 15,000 15,000",
+   "2 TOTAL 25,000",
+   "CASH 100,000",
+   "CHANGE 75,000"
+  ],
+  "truth": {
+   "total": 25000,
+   "items": [
+    {
+     "name": "beef C roll 3pcs",
+     "price": 10000
+    },
+    {
+     "name": "kaya bred",
+     "price": 15000
+    }
+   ]
+  }
+ },
+ {
+  "id": 19,
+  "lines": [
+   "1 FUTAMI 17 GREEN TEA (CLAS 12,500",
+   "1 EGG TART 13,000",
+   "1 GRAIN CROQUE MONSIEUR 17,000",
+   "TOTAL 42,500",
+   "CASH 50,000",
+   "CHANGE 7,500"
+  ],
+  "truth": {
+   "total": 42500,
+   "items": [
+    {
+     "name": "FUTAMI 17 GREEN TEA (CLAS",
+     "price": 12500
+    },
+    {
+     "name": "EGG TART",
+     "price": 13000
+    },
+    {
+     "name": "GRAIN CROQUE MONSIEUR",
+     "price": 17000
+    }
+   ]
+  }
+ },
+ {
+  "id": 20,
+  "lines": [
+   "2 JAMUR 10,000",
+   "1 TAHU 5,000",
+   "SUBTOTAL 15,000",
+   "PB1 10% 1,500",
+   "TOTAL 16,500",
+   "CASH 20,000",
+   "Change 3,500"
+  ],
+  "truth": {
+   "total": 16500,
+   "items": [
+    {
+     "name": "JAMUR",
+     "price": 10000
+    },
+    {
+     "name": "TAHU",
+     "price": 5000
+    }
+   ]
+  }
+ },
+ {
+  "id": 21,
+  "lines": [
+   "1 Mango Lemon Tea Rp 29,090",
+   "1 Sliders Set Rp 113,636",
+   "1 Chicken Vege Rice Bowl Rp 86,363",
+   "1 Discount BCA 15% -Rp 34,363",
+   "Net Total: Rp 194,726",
+   "Srv Ch Rp 9,736",
+   "TAX Rp 20,446",
+   "TOTAL: Rp 224,908",
+   "Visa Rp 224,908"
+  ],
+  "truth": {
+   "total": 224908,
+   "items": [
+    {
+     "name": "Mango Lemon Tea",
+     "price": 29090
+    },
+    {
+     "name": "Sliders Set",
+     "price": 113636
+    },
+    {
+     "name": "Chicken Vege Rice Bowl",
+     "price": 86363
+    },
+    {
+     "name": "Discount BCA 15%",
+     "price": 34363
+    }
+   ]
+  }
+ },
+ {
+  "id": 22,
+  "lines": [
+   "1 RedVelvet Nutella 280,000",
+   ".5 Free Mini Candle",
+   "1 Large Box",
+   "SUBTOTAL 280,000",
+   "PB1 28,000",
+   "TOTAL 308,000",
+   "BCA Card 308,000"
+  ],
+  "truth": {
+   "total": 308000,
+   "items": [
+    {
+     "name": "RedVelvet Nutella",
+     "price": 280000
+    }
+   ]
+  }
+ },
+ {
+  "id": 23,
+  "lines": [
+   "1 BUBBLE GUM 18,182",
+   "Subtotal 18,182",
+   "PAJAK 10% 1,818",
+   "1 Total 20.000",
+   "CASH 20.000"
+  ],
+  "truth": {
+   "total": 20000,
+   "items": [
+    {
+     "name": "BUBBLE GUM",
+     "price": 18182
+    }
+   ]
+  }
+ },
+ {
+  "id": 24,
+  "lines": [
+   "1 PAIN AU CHOCOLATE 11,000",
+   "1 CHOCO CUSTARD PASTRY 12,000",
+   "1 MILK PASTRY ROLL 9,000",
+   "1 REAL CHEESE INSIDE BREAD 13,500",
+   "1 SAUSAGE BREAD 15,000",
+   "1 HAM CHEESE FLAT BREAD 20,000",
+   "TOTAL 80,500",
+   "CASH 100,000",
+   "CHANGE 19,500"
+  ],
+  "truth": {
+   "total": 80500,
+   "items": [
+    {
+     "name": "PAIN AU CHOCOLATE",
+     "price": 11000
+    },
+    {
+     "name": "CHOCO CUSTARD PASTRY",
+     "price": 12000
+    },
+    {
+     "name": "MILK PASTRY ROLL",
+     "price": 9000
+    },
+    {
+     "name": "REAL CHEESE INSIDE BREAD",
+     "price": 13500
+    },
+    {
+     "name": "SAUSAGE BREAD",
+     "price": 15000
+    },
+    {
+     "name": "HAM CHEESE FLAT BREAD",
+     "price": 20000
+    }
+   ]
+  }
+ },
+ {
+  "id": 25,
+  "lines": [
+   "1Prs Sop Sui Jiao 33,000",
+   "1Prs Ha Kaou Udng 28,000",
+   "1Prs Sio May Kpting 23,500",
+   "1Prs Siomay Kmbinasi 23,000",
+   "1Prs Leng Hong Kien 30,000",
+   "1Prs Mie Kgkung Trsi 35,500",
+   "1Gls Es Teh Tawar 7,000",
+   "Subtotal 180,000",
+   "Service Charge 9,000",
+   "Pb 1 18,900",
+   "Total 207,900",
+   "Total Item 7",
+   "Total Qty 7"
+  ],
+  "truth": {
+   "total": 207900,
+   "items": [
+    {
+     "name": "Sop Sui Jiao",
+     "price": 33000
+    },
+    {
+     "name": "Ha Kaou Udng",
+     "price": 28000
+    },
+    {
+     "name": "Sio May Kpting",
+     "price": 23500
+    },
+    {
+     "name": "Siomay Kmbinasi",
+     "price": 23000
+    },
+    {
+     "name": "Leng Hong Kien",
+     "price": 30000
+    },
+    {
+     "name": "Mie Trsi Kgkung",
+     "price": 35500
+    },
+    {
+     "name": "Es Teh Tawar",
+     "price": 7000
+    }
+   ]
+  }
+ },
+ {
+  "id": 26,
+  "lines": [
+   "NASI MERAH/PUTIH",
+   "1x 5.000 5.000",
+   "SAYUR",
+   "2x 4.000 8.000",
+   "KERUPUK/SAMBEL",
+   "1x 2.000 2.000",
+   "AYAM",
+   "1x 14.000 14.000",
+   "MINUMAN KEMASAN/REFILL",
+   "1x 6.000 6.000",
+   "Total Rp. 35.000"
+  ],
+  "truth": {
+   "total": 35000,
+   "items": [
+    {
+     "name": "NASI MERAH/PUTIH",
+     "price": 5000
+    },
+    {
+     "name": "SAYUR",
+     "price": 8000
+    },
+    {
+     "name": "KERUPUK/SAMBEL",
+     "price": 2000
+    },
+    {
+     "name": "AYAM",
+     "price": 14000
+    },
+    {
+     "name": "MINUMAN KEMASAN/REFILL",
+     "price": 6000
+    }
+   ]
+  }
+ },
+ {
+  "id": 27,
+  "lines": [
+   "THAI ICED TEA (L)",
+   "1 16,363 16.363",
+   "Jumlah Item 1",
+   "Sub Total 16,363",
+   "Pajak Resto 1,636",
+   "Grand Total 17,999"
+  ],
+  "truth": {
+   "total": 17999,
+   "items": [
+    {
+     "name": "THAI ICED TEA (L)",
+     "price": 16363
+    }
+   ]
+  }
+ },
+ {
+  "id": 28,
+  "lines": [
+   "ELEPHANT READ BEAN",
+   "1 12,000 12,000",
+   "chapsal twister donnut",
+   "1 10,000 10,000",
+   "2 TOTAL 22,000",
+   "CASH 22,000",
+   "CHANGE 0"
+  ],
+  "truth": {
+   "total": 22000,
+   "items": [
+    {
+     "name": "ELEPHANT READ BEAN",
+     "price": 12000
+    },
+    {
+     "name": "chapsal twister donnut",
+     "price": 10000
+    }
+   ]
+  }
+ },
+ {
+  "id": 29,
+  "lines": [
+   "Sabun Beras 1",
+   "30000 30000",
+   "Sub Total",
+   "30000",
+   "Discount(0%)",
+   "Tunai",
+   "50000",
+   "Kembalian 20000"
+  ],
+  "truth": {
+   "total": null,
+   "items": [
+    {
+     "name": "Sabun Beras",
+     "price": 30000
+    }
+   ]
+  }
+ },
+ {
+  "id": 30,
+  "lines": [
+   "1 REDBEAN BRE/D 9,000",
+   "1 FRANKFRUT S/USAGE ROLL 12,000",
+   "TOTAL 21,000",
+   "CASH 50,000",
+   "CHANGE 29,000"
+  ],
+  "truth": {
+   "total": 21000,
+   "items": [
+    {
+     "name": "REDBEAN BRE/D",
+     "price": 9000
+    },
+    {
+     "name": "FRANKFRUT S/USAGE ROLL",
+     "price": 12000
+    }
+   ]
+  }
+ },
+ {
+  "id": 31,
+  "lines": [
+   "1 PREMIUM TOAST PAN BREAD 24,000",
+   "TOTAL 24,000",
+   "CASH 24,000",
+   "CHANGE 0"
+  ],
+  "truth": {
+   "total": 24000,
+   "items": [
+    {
+     "name": "PREMIUM TOAST PAN BREAD",
+     "price": 24000
+    }
+   ]
+  }
+ },
+ {
+  "id": 32,
+  "lines": [
+   "1 Nasi (MLY) 6.000",
+   "Subtotal 6.000",
+   "TOTAL 6.000",
+   "Go-Pay static QR 6.000"
+  ],
+  "truth": {
+   "total": 6000,
+   "items": [
+    {
+     "name": "Nasi (MLY)",
+     "price": 6000
+    }
+   ]
+  }
+ },
+ {
+  "id": 33,
+  "lines": [
+   "1 GRAINS PAN BREAD 20,500",
+   "1 ICED HIBISCUS LYCHEE TEA 37,000",
+   "TOTAL 57,500",
+   "GIFT50 50,000",
+   "811923270311",
+   "CASH 7,500",
+   "CHANGE 0"
+  ],
+  "truth": {
+   "total": 57500,
+   "items": [
+    {
+     "name": "GRAINS PAN BREAD",
+     "price": 20500
+    },
+    {
+     "name": "ICED HIBISCUS LYCHEE TEA",
+     "price": 37000
+    }
+   ]
+  }
+ },
+ {
+  "id": 34,
+  "lines": [
+   "1 GRILLED BABY POTATO (R 50,500",
+   "1 TRUFFLE CREAM 76,000",
+   "1 CARBONARA 70,500",
+   "2 ORIGINAL BREWED TEA 46,000",
+   "SUBTTL 243,000",
+   "SVC CHG 6% 14,580",
+   "PB1 10% 25,758",
+   "TOTAL 283,338",
+   "VISA 283,338",
+   "5962"
+  ],
+  "truth": {
+   "total": 283338,
+   "items": [
+    {
+     "name": "GRILLED BABY POTATO (R",
+     "price": 50500
+    },
+    {
+     "name": "TRUFFLE CREAM",
+     "price": 76000
+    },
+    {
+     "name": "CARBONARA",
+     "price": 70500
+    },
+    {
+     "name": "ORIGINAL BREWED TEA",
+     "price": 46000
+    }
+   ]
+  }
+ },
+ {
+  "id": 35,
+  "lines": [
+   "1 BLACK",
+   "1 PEPPER MEATBALL 76,500",
+   "QUARTO FORMANGGI PASTA 82,500",
+   "1 GREEN",
+   "TEA WITH CRUMBLE 56,000",
+   "2 ORIGINAL BREWED TEA 46,000",
+   "SUBTTL 261,000",
+   "SVC CHG 6% 15,660",
+   "PB1 10% 27,666",
+   "TOTAL 304,326"
+  ],
+  "truth": {
+   "total": 304326,
+   "items": [
+    {
+     "name": "BLACK PEPPER MEATBALL",
+     "price": 76500
+    },
+    {
+     "name": "QUARTO FORMANGGI PASTA",
+     "price": 82500
+    },
+    {
+     "name": "GREEN TEA WITH CRUMBLE",
+     "price": 56000
+    },
+    {
+     "name": "ORIGINAL BREWED TEA",
+     "price": 46000
+    }
+   ]
+  }
+ },
+ {
+  "id": 36,
+  "lines": [
+   "Soft Ori 3 Top 17,272",
+   "1",
+   "Oreo 0",
+   "Top",
+   "Top Oreo 0",
+   "Banana 0",
+   "Top",
+   "SubTotal: 17,272",
+   "PB1: 1,727",
+   "Total: 18,999",
+   "cash: 18,999"
+  ],
+  "truth": {
+   "total": 18999,
+   "items": [
+    {
+     "name": "Soft Ori 3 Top",
+     "price": 17272
+    }
+   ]
+  }
+ },
+ {
+  "id": 37,
+  "lines": [
+   "Ice Lemon Tea 13,636",
+   "Gyro Platter - Regular 50,000",
+   "Subtotal 63,636",
+   "PB1-TAX Tax 6,364",
+   "For Here Total 70,000",
+   "Cash 70,000"
+  ],
+  "truth": {
+   "total": 70000,
+   "items": [
+    {
+     "name": "Ice Lemon Tea",
+     "price": 13636
+    },
+    {
+     "name": "-",
+     "price": 50000
+    }
+   ]
+  }
+ },
+ {
+  "id": 38,
+  "lines": [
+   "1 20,000",
+   "TT 20,000",
+   "TOTAL 20,000",
+   "CASH 100,000",
+   "CHANGE 80,000"
+  ],
+  "truth": {
+   "total": 20000,
+   "items": [
+    {
+     "name": "TT",
+     "price": 20000
+    }
+   ]
+  }
+ },
+ {
+  "id": 39,
+  "lines": [
+   "PKT TELOR/PERKEDEL 26,000",
+   "TERONG 12,000",
+   "PARU 23,000",
+   "SBL GR ATI/AMPLA 20,000",
+   "NESTLE 330 ML 8,000",
+   "5.00 xITEMS",
+   "SUBTOTAL 89,000",
+   "TAX 10% 8,900",
+   "TOTAL 97,900",
+   "CASH 100,000",
+   "CHANGE 2,100"
+  ],
+  "truth": {
+   "total": 97900,
+   "items": [
+    {
+     "name": "PKT TELOR/PERKEDEL",
+     "price": 26000
+    },
+    {
+     "name": "TERONG",
+     "price": 12000
+    },
+    {
+     "name": "PARU",
+     "price": 23000
+    },
+    {
+     "name": "SBL GR ATI/AMPLA",
+     "price": 20000
+    },
+    {
+     "name": "NESTLE 330 ML",
+     "price": 8000
+    }
+   ]
+  }
+ },
+ {
+  "id": 40,
+  "lines": [
+   "Gojek Chicken 1 95,000",
+   "Chilli Sauce H",
+   "Gojek Chicken 1 180,000",
+   "Soy Sauce F",
+   "Gojek French 1 70,000",
+   "Fries",
+   "Sub Total 345,000",
+   "Service 0",
+   "Tax 34,500",
+   "Discount 0",
+   "TOTAL 379,500"
+  ],
+  "truth": {
+   "total": 379500,
+   "items": [
+    {
+     "name": "Gojek Chicken Chilli Sauce H",
+     "price": 95000
+    },
+    {
+     "name": "Gojek Chicken Soy Sauce F",
+     "price": 180000
+    },
+    {
+     "name": "Gojek French Fries",
+     "price": 70000
+    }
+   ]
+  }
+ },
+ {
+  "id": 41,
+  "lines": [
+   "SOGOGI JAPCHAE 1 150,000",
+   "GONG GIBAB 7 105,000",
+   "CHULPAN CHEESE 1 230,000",
+   "DAK GALBI",
+   "CREAM TEOK PO KI 1 95,000",
+   "EL KEUN 1 120,000",
+   "HWANGTAE",
+   "SUNDUBU(TUKBEGI)",
+   "CHAM KKOT SAL 2 620,000",
+   "U SAM GYEOP 2 290,000",
+   "U SEOL 2 390,000",
+   "U SAM GYEOP 1 0",
+   "ICE COFFE MIX 3 0",
+   "ICE BLACK COFFE 1 0",
+   "Sub Total 2,000,000",
+   "Service 140,000",
+   "Tax 212,460",
+   "0",
+   "Discount",
+   "2,352,460",
+   "TOTAL",
+   "Card 2,352,460",
+   "0",
+   "CHANGE"
+  ],
+  "truth": {
+   "total": 2352460,
+   "items": [
+    {
+     "name": "SOGOGI JAPCHAE",
+     "price": 150000
+    },
+    {
+     "name": "GONG GIBAB",
+     "price": 105000
+    },
+    {
+     "name": "CHULPAN CHEESE DAK GALBI",
+     "price": 230000
+    },
+    {
+     "name": "CREAM TEOK PO KI",
+     "price": 95000
+    },
+    {
+     "name": "EL KEUN HWANGTAE",
+     "price": 120000
+    },
+    {
+     "name": "SUNDUBU(TUKBEGI) CHAM KKOT SAL",
+     "price": 620000
+    },
+    {
+     "name": "U SAM GYEOP",
+     "price": 290000
+    },
+    {
+     "name": "U SEOL",
+     "price": 390000
+    },
+    {
+     "name": "U SAM GYEOP",
+     "price": 0
+    },
+    {
+     "name": "ICE COFFE MIX",
+     "price": 0
+    },
+    {
+     "name": "ICE BLACK COFFE",
+     "price": 0
+    }
+   ]
+  }
+ },
+ {
+  "id": 42,
+  "lines": [
+   "STIX CINNAMON",
+   "1 19,000 19,000",
+   "CINNAMON SUGAR",
+   "1 17,000 17,000",
+   "TRIPPLE CHEESE",
+   "1 17,000 17,000",
+   "SUB TOTAL 53,000",
+   "GRAND TOTAL 53,000",
+   "VISA 1851 53,000",
+   "CHANGE DUE 0"
+  ],
+  "truth": {
+   "total": 53000,
+   "items": [
+    {
+     "name": "STIX CINNAMON",
+     "price": 19000
+    },
+    {
+     "name": "CINNAMON SUGAR",
+     "price": 17000
+    },
+    {
+     "name": "TRIPPLE CHEESE",
+     "price": 17000
+    }
+   ]
+  }
+ },
+ {
+  "id": 43,
+  "lines": [
+   "ROTI UNYIL 170 272.000",
+   "PAPER BAG BESAR 1 6.000",
+   "Total 278.000",
+   "Cash 300.000",
+   "Kembali 22.000",
+   "Total Qty. 171"
+  ],
+  "truth": {
+   "total": 278000,
+   "items": [
+    {
+     "name": "ROTI UNYIL",
+     "price": 272000
+    },
+    {
+     "name": "PAPER BAG BESAR",
+     "price": 6000
+    }
+   ]
+  }
+ },
+ {
+  "id": 44,
+  "lines": [
+   "THAI ICED TEA (L)",
+   "1 16,363 16.363",
+   "Jumlah Item 1",
+   "Sub Total 16.363",
+   "Pajak Resto 1,636",
+   "Grand Total 17,999"
+  ],
+  "truth": {
+   "total": 17999,
+   "items": [
+    {
+     "name": "THAI ICED TEA (L)",
+     "price": 16363
+    }
+   ]
+  }
+ },
+ {
+  "id": 45,
+  "lines": [
+   "1 AOP Seafood 85,000",
+   "1 Omurice Katsu Curry 95,000",
+   "1 Earl Gray Tea 35,000",
+   "1 Hot Tea 25,000",
+   "SUBTOTAL 240,000",
+   "Service 21,600",
+   "PB1 26,160",
+   "TOTAL 287,760"
+  ],
+  "truth": {
+   "total": 287760,
+   "items": [
+    {
+     "name": "AOP Seafood",
+     "price": 85000
+    },
+    {
+     "name": "Omurice Katsu Curry",
+     "price": 95000
+    },
+    {
+     "name": "Earl Gray Tea",
+     "price": 35000
+    },
+    {
+     "name": "Hot Tea",
+     "price": 25000
+    }
+   ]
+  }
+ },
+ {
+  "id": 46,
+  "lines": [
+   "MARBLE CASTELA",
+   "1 22,000 22,000",
+   "1 TOTAL 22,000",
+   "CASH 22,000",
+   "CHANGE",
+   "0"
+  ],
+  "truth": {
+   "total": 22000,
+   "items": [
+    {
+     "name": "MARBLE CASTELA",
+     "price": 22000
+    }
+   ]
+  }
+ },
+ {
+  "id": 47,
+  "lines": [
+   "1 Seaweed Chicken 42,000",
+   "1 - Sedang 0",
+   "ITEMS: 1 42,000",
+   "Total 42,000",
+   "Pay Cash 50,000 Change: 8,000"
+  ],
+  "truth": {
+   "total": 42000,
+   "items": [
+    {
+     "name": "Seaweed Chicken",
+     "price": 42000
+    }
+   ]
+  }
+ },
+ {
+  "id": 48,
+  "lines": [
+   "1 SB 1 OR 28,636",
+   "1 Chokocha Flt 13,636",
+   "1 Bbq Bento 13,636",
+   "Sub Total 55,908",
+   "P.Rest 10 % 5,592",
+   "Total 61,500",
+   "Cash 70,000",
+   "Kembali 8,500",
+   "3 Items,"
+  ],
+  "truth": {
+   "total": 61500,
+   "items": [
+    {
+     "name": "SB 1 OR",
+     "price": 28636
+    },
+    {
+     "name": "Chokocha Flt",
+     "price": 13636
+    },
+    {
+     "name": "Bbq Bento",
+     "price": 13636
+    }
+   ]
+  }
+ },
+ {
+  "id": 49,
+  "lines": [
+   "1x 52.000 52.000",
+   "Nasi CampurBali",
+   "1x 22.000 22.000",
+   "Lemon",
+   "SubTTL 74.000",
+   "TAX 7.400",
+   "CASH 81.400"
+  ],
+  "truth": {
+   "total": null,
+   "items": [
+    {
+     "name": "Nasi CampurBali",
+     "price": 52000
+    },
+    {
+     "name": "Lemon",
+     "price": 22000
+    }
+   ]
+  }
+ },
+ {
+  "id": 50,
+  "lines": [
+   "2 CHOCOLATE ECLAIR 26,000",
+   "TOTAL 26,000",
+   "CASH 26,000",
+   "CHANGE 0"
+  ],
+  "truth": {
+   "total": 26000,
+   "items": [
+    {
+     "name": "CHOCOLATE ECLAIR",
+     "price": 26000
+    }
+   ]
+  }
+ },
+ {
+  "id": 51,
+  "lines": [
+   "118 Round Wagyu (1gr) 47.200",
+   "1 Wagyu Rice Box 10.000",
+   "Subtotal 57.200",
+   "TOTAL 57.200",
+   "BCA 57.200"
+  ],
+  "truth": {
+   "total": 57200,
+   "items": [
+    {
+     "name": "Round Wagyu (1gr)",
+     "price": 47200
+    },
+    {
+     "name": "Wagyu Rice Box",
+     "price": 10000
+    }
+   ]
+  }
+ },
+ {
+  "id": 52,
+  "lines": [
+   "2 KENTHIR 2 42.000",
+   "2 KOL GORENG 6.000",
+   "2 TEH MANIS 8.000",
+   "Subtotal 56.000",
+   "Total 56.000",
+   "CASH 56.000",
+   "Kembalian 0"
+  ],
+  "truth": {
+   "total": 56000,
+   "items": [
+    {
+     "name": "KENTHIR 2",
+     "price": 42000
+    },
+    {
+     "name": "KOL GORENG",
+     "price": 6000
+    },
+    {
+     "name": "TEH MANIS",
+     "price": 8000
+    }
+   ]
+  }
+ },
+ {
+  "id": 53,
+  "lines": [
+   "1 Large 1 11.000",
+   "1 *Rhum 0",
+   "1 Pastry Keju 20.000",
+   "1 *Plastik kcl 0",
+   "4 Total 31.000",
+   "Bayar 40.000",
+   "Kembali 9.000"
+  ],
+  "truth": {
+   "total": 31000,
+   "items": [
+    {
+     "name": "Large 1",
+     "price": 11000
+    },
+    {
+     "name": "Pastry Keju",
+     "price": 20000
+    }
+   ]
+  }
+ },
+ {
+  "id": 54,
+  "lines": [
+   "4003-Blueberry Fuji",
+   "40.000 x1 40.000",
+   "6001-Plastic Bag Small",
+   "0 x1 0",
+   "Total Item: 2",
+   "Total. 40.000",
+   "Cash",
+   "Tendered: 50.000",
+   "Change: 10.000"
+  ],
+  "truth": {
+   "total": 40000,
+   "items": [
+    {
+     "name": "4003-Blueberry Fuji",
+     "price": 40000
+    },
+    {
+     "name": "6001-Plastic Bag Small",
+     "price": 0
+    }
+   ]
+  }
+ },
+ {
+  "id": 55,
+  "lines": [
+   "Cha Keaw L... x2 60.000",
+   "Cha Keaw L... x2 60.000",
+   "BCA PAY... (100%) 60.000)",
+   "Total 60.000",
+   "EDC 60.000"
+  ],
+  "truth": {
+   "total": 60000,
+   "items": [
+    {
+     "name": "Cha Keaw L...",
+     "price": 60000
+    },
+    {
+     "name": "Cha Keaw L...",
+     "price": 60000
+    }
+   ]
+  }
+ },
+ {
+  "id": 56,
+  "lines": [
+   "Thai Iced T. .x1 20.000",
+   "Subtotal 20.000",
+   "Total 20.000",
+   "Cash 20.000",
+   "Change 0"
+  ],
+  "truth": {
+   "total": 20000,
+   "items": [
+    {
+     "name": "Thai Iced T. .x1",
+     "price": 20000
+    }
+   ]
+  }
+ },
+ {
+  "id": 57,
+  "lines": [
+   "1 SEAFOOD MARINARA 85,000",
+   "1 CREAMY MARINARA SALMON 85.500",
+   "2 LYCHEE ICE TEA 77,000",
+   "SUBTTL 247,500",
+   "SUC CHG 6% 14,850",
+   "PB1 10% 26,235",
+   "TOTAL 288,585"
+  ],
+  "truth": {
+   "total": 288585,
+   "items": [
+    {
+     "name": "SEAFOOD MARINARA",
+     "price": 85000
+    },
+    {
+     "name": "CREAMY MARINARA SALMON",
+     "price": 85500
+    },
+    {
+     "name": "LYCHEE ICE TEA",
+     "price": 77000
+    }
+   ]
+  }
+ },
+ {
+  "id": 58,
+  "lines": [
+   "1 Viet Milk Coffee 25.000",
+   "+Hot",
+   "+M",
+   "Subtotal 25.000",
+   "Total 25.000",
+   "CASH 25.000",
+   "Kembalian 0"
+  ],
+  "truth": {
+   "total": 25000,
+   "items": [
+    {
+     "name": "Viet Milk Coffee",
+     "price": 25000
+    }
+   ]
+  }
+ },
+ {
+  "id": 59,
+  "lines": [
+   "1 XLB Org Pork 10x 78,000",
+   "1 Sicito Babi 65,000",
+   "1 Hotplate Tahu 58,000",
+   "1 DF Fish Fillet Garlc 108,000",
+   "1 LM Pork Belly 88,000",
+   "1 Siew Mai 38,800",
+   "5 Kwan Yin Cup 50,000",
+   "1 Herbal Jelly 38,000",
+   "1 Onde-Onde 38,000",
+   "ITEMS: 13 561,800",
+   "Service charge 42,135",
+   "PB1 60,394",
+   "Total 664,329"
+  ],
+  "truth": {
+   "total": 664329,
+   "items": [
+    {
+     "name": "XLB Org Pork 10x",
+     "price": 78000
+    },
+    {
+     "name": "Sicito Babi",
+     "price": 65000
+    },
+    {
+     "name": "Hotplate Tahu",
+     "price": 58000
+    },
+    {
+     "name": "DF Fish Fillet Garlc",
+     "price": 108000
+    },
+    {
+     "name": "LM Pork Belly",
+     "price": 88000
+    },
+    {
+     "name": "Siew Mai",
+     "price": 38800
+    },
+    {
+     "name": "Kwan Yin Cup",
+     "price": 50000
+    },
+    {
+     "name": "Herbal Jelly",
+     "price": 38000
+    },
+    {
+     "name": "Onde-Onde",
+     "price": 38000
+    }
+   ]
+  }
+ },
+ {
+  "id": 60,
+  "lines": [
+   "1 VANILLA CHOCO HEART CAKE 180,000",
+   "TOTAL 180,000",
+   "VISA CARD 180,000"
+  ],
+  "truth": {
+   "total": 180000,
+   "items": [
+    {
+     "name": "VANILLA CHOCO HEART CAKE",
+     "price": 180000
+    }
+   ]
+  }
+ },
+ {
+  "id": 61,
+  "lines": [
+   "Populaire Chocolate",
+   "1 4,500 4,500",
+   "Paddle Pop Choco Magma",
+   "1 3,000 3,000",
+   "Sub Total 7,500",
+   "Pajak Resto (10%) 750",
+   "Total Bayar 8,250",
+   "Uang Bayar 10,000",
+   "Free Kembalian 50",
+   "Total Kembalian 1,800"
+  ],
+  "truth": {
+   "total": 8250,
+   "items": [
+    {
+     "name": "Populaire Chocolate",
+     "price": 4500
+    },
+    {
+     "name": "Paddle Pop Choco Magma",
+     "price": 3000
+    }
+   ]
+  }
+ },
+ {
+  "id": 62,
+  "lines": [
+   "1 French Fries 10,909",
+   "2 Cheese Burger 36,364",
+   "1 Milo 9.091",
+   "SUBTOTAL 56,364",
+   "PB1 5,636",
+   "TOTAL 62,000",
+   "CASH 100,000",
+   "Change 38,000"
+  ],
+  "truth": {
+   "total": 62000,
+   "items": [
+    {
+     "name": "French Fries",
+     "price": 10909
+    },
+    {
+     "name": "Cheese Burger",
+     "price": 36364
+    },
+    {
+     "name": "Milo",
+     "price": 9091
+    }
+   ]
+  }
+ },
+ {
+  "id": 63,
+  "lines": [
+   "ISI CAMPUR 1 43,636 43.636",
+   "A.MINERAL BOTOL 1 8.000 8.000",
+   "TOTAL 51,636",
+   "TAX 10.00 % 5,164",
+   "GRAND TOTAL 56,800",
+   "TUNAI 110,000",
+   "KEMBALI 53.200"
+  ],
+  "truth": {
+   "total": 56800,
+   "items": [
+    {
+     "name": "ISI CAMPUR",
+     "price": 43636
+    },
+    {
+     "name": "A.MINERAL BOTOL",
+     "price": 8000
+    }
+   ]
+  }
+ },
+ {
+  "id": 64,
+  "lines": [
+   "1 WHOLE WHEAT PAN BREAD 20,000",
+   "TOTAL 20,000",
+   "CASH 100,000",
+   "CHANGE 80,000"
+  ],
+  "truth": {
+   "total": 20000,
+   "items": [
+    {
+     "name": "WHOLE WHEAT PAN BREAD",
+     "price": 20000
+    }
+   ]
+  }
+ },
+ {
+  "id": 65,
+  "lines": [
+   "BASO TAHU 1 43.636 43.636",
+   "NASI PUTIH 1 6.000 6.000",
+   "TOTAL 49.636",
+   "TAX 10.00 % 4.964",
+   "GRAND TOTAL 54.600",
+   "TUNAI 60.100",
+   "KEMBALI 5.500"
+  ],
+  "truth": {
+   "total": 54600,
+   "items": [
+    {
+     "name": "BASO TAHU",
+     "price": 43636
+    },
+    {
+     "name": "NASI PUTIH",
+     "price": 6000
+    }
+   ]
+  }
+ },
+ {
+  "id": 66,
+  "lines": [
+   "AIR MINERAL 7,000",
+   "TL 7,000",
+   "CASH 7,000"
+  ],
+  "truth": {
+   "total": 7000,
+   "items": [
+    {
+     "name": "AIR MINERAL",
+     "price": 7000
+    }
+   ]
+  }
+ },
+ {
+  "id": 67,
+  "lines": [
+   "1 PAKET BER2 69,091",
+   "1 BREAD N CHEESE DEL",
+   "1 MAC N CHEESE DEL",
+   "1 PEPSI DEL",
+   "1 P/P THUOSAND ISL DEL",
+   "1 LIPTON ICE TEA DEL",
+   "SUBTOTAL 69,091",
+   "TAX 6,909",
+   "TOTAL 76,000"
+  ],
+  "truth": {
+   "total": 76000,
+   "items": [
+    {
+     "name": "PAKET BER2",
+     "price": 69091
+    }
+   ]
+  }
+ },
+ {
+  "id": 68,
+  "lines": [
+   "2 X 13,000",
+   "Honey Mandarin 26,000",
+   "TOTAL 26,000",
+   "CASH 30,000",
+   "CHANGE 4,000"
+  ],
+  "truth": {
+   "total": 26000,
+   "items": [
+    {
+     "name": "Honey Mandarin",
+     "price": 26000
+    }
+   ]
+  }
+ },
+ {
+  "id": 69,
+  "lines": [
+   "1 SOTO MEDAN+NASI 59.500",
+   "1 GADO-GADO 34.500",
+   "1 SOTO BETAWI + NASI 57.500",
+   "Subtotal 151.500",
+   "Service Charge 5 7.575",
+   "Pajak RESTO 10% 15.908",
+   "3TOTAL 174.983"
+  ],
+  "truth": {
+   "total": 174983,
+   "items": [
+    {
+     "name": "SOTO MEDAN+NASI",
+     "price": 59500
+    },
+    {
+     "name": "GADO-GADO",
+     "price": 34500
+    },
+    {
+     "name": "SOTO BETAWI + NASI",
+     "price": 57500
+    }
+   ]
+  }
+ },
+ {
+  "id": 70,
+  "lines": [
+   "1 KaraageCurryTeishoku 69,000",
+   "1 Lemon Plate 19,000",
+   "1 Ocha Hot",
+   "15,000",
+   "SUBTOTAL 103,000",
+   "Service 7,725",
+   "PB1",
+   "11,073",
+   "TOTAL 121,798",
+   "Total item 3 Total Qty 3"
+  ],
+  "truth": {
+   "total": 121798,
+   "items": [
+    {
+     "name": "KaraageCurryTeishoku",
+     "price": 69000
+    },
+    {
+     "name": "Lemon Plate",
+     "price": 19000
+    },
+    {
+     "name": "Ocha Hot",
+     "price": 15000
+    }
+   ]
+  }
+ },
+ {
+  "id": 71,
+  "lines": [
+   "1 Dum Dum Thai Coffee 19.000",
+   "1 Ice 1.000",
+   "Subtotal 20.000",
+   "TOTAL 20.000",
+   "Cash 50.000",
+   "Change Due 30.000"
+  ],
+  "truth": {
+   "total": 20000,
+   "items": [
+    {
+     "name": "Dum Dum Thai Coffee",
+     "price": 19000
+    }
+   ]
+  }
+ },
+ {
+  "id": 72,
+  "lines": [
+   "STIX CINNAMON",
+   "19,000 19,000",
+   "1 x",
+   "TRIPPLE CHEESE",
+   "17,000 17,000",
+   "1 x",
+   "SUB TOTAL 36,000",
+   "GRAND TOTAL 36,000",
+   "MASTER 4607 36,000",
+   "CHANGE DUE 0"
+  ],
+  "truth": {
+   "total": 36000,
+   "items": [
+    {
+     "name": "STIX CINNAMON",
+     "price": 19000
+    },
+    {
+     "name": "TRIPPLE CHEESE",
+     "price": 17000
+    }
+   ]
+  }
+ },
+ {
+  "id": 73,
+  "lines": [
+   "ICED TT 20,000",
+   "TOTAL 20,000",
+   "CASH 50,000",
+   "CHANGE 30,000"
+  ],
+  "truth": {
+   "total": 20000,
+   "items": [
+    {
+     "name": "ICED TT",
+     "price": 20000
+    }
+   ]
+  }
+ },
+ {
+  "id": 74,
+  "lines": [
+   "THAI ICED TEA",
+   "1 @20.000 20.000",
+   "SUB-TOTAL 20.000",
+   "GRANDTOTAL 20.000",
+   "CASH 20.000",
+   "CHANGED 0"
+  ],
+  "truth": {
+   "total": 20000,
+   "items": [
+    {
+     "name": "THAI ICED TEA",
+     "price": 20000
+    }
+   ]
+  }
+ },
+ {
+  "id": 75,
+  "lines": [
+   "2 KFC Winger HC 40,000",
+   "1 Ori Bento 13,636",
+   "1 Mango Float 5,909",
+   "1 F.Wngr GES-HC 0",
+   "1 CHARGE TA 909",
+   "Sub Total 60,454",
+   "P.Rest 10 % 6,046",
+   "Total 66,500",
+   "Cash 100,000",
+   "Kembali 33,500",
+   "6 Items,"
+  ],
+  "truth": {
+   "total": 66500,
+   "items": [
+    {
+     "name": "KFC Winger HC",
+     "price": 40000
+    },
+    {
+     "name": "Ori Bento",
+     "price": 13636
+    },
+    {
+     "name": "Mango Float",
+     "price": 5909
+    },
+    {
+     "name": "F.Wngr GES-HC",
+     "price": 0
+    },
+    {
+     "name": "CHARGE TA",
+     "price": 909
+    }
+   ]
+  }
+ },
+ {
+  "id": 76,
+  "lines": [
+   "Enting2 Dua Bandeng Ori 31.000",
+   "01069 1 31.000",
+   "TAHU BAKSO Grg Ayam VC [biji 68.000",
+   "07165 10 6.800",
+   "QTY 11 ITEMS 2",
+   "TOTAL 99.000",
+   "KARTU 99.000"
+  ],
+  "truth": {
+   "total": 99000,
+   "items": [
+    {
+     "name": "Enting2 Dua Bandeng Ori",
+     "price": 31000
+    },
+    {
+     "name": "TAHU BAKSO Grg Ayam VC [biji",
+     "price": 68000
+    }
+   ]
+  }
+ },
+ {
+  "id": 77,
+  "lines": [
+   "*2 Cheese Tart Rp 58000.00",
+   "Bag-S",
+   "PS Carrier",
+   "Subtotal: Rp 58000.00",
+   "Total Tax Included: Rp 5272.73",
+   "Total: Rp 58000.00",
+   "Customer Paid Cash: Rp 100000.00",
+   "Customer Change: Rp 42000.00"
+  ],
+  "truth": {
+   "total": 58000,
+   "items": [
+    {
+     "name": "Cheese Tart",
+     "price": 58000
+    }
+   ]
+  }
+ },
+ {
+  "id": 78,
+  "lines": [
+   "2 Mineral Water 18 000",
+   "1 Teh Tawar Dingin 11.000",
+   "2 Soto Betawi 116.000",
+   "1 NASI PUTIH 9.000",
+   "Subtotal 154 000",
+   "Servi Charge 5/ 7 700",
+   "Pajak Rest 10> 16 170",
+   "6 Total 177.870"
+  ],
+  "truth": {
+   "total": 177870,
+   "items": [
+    {
+     "name": "Mineral Water",
+     "price": 18000
+    },
+    {
+     "name": "Teh Tawar Dingin",
+     "price": 11000
+    },
+    {
+     "name": "Soto Betawi",
+     "price": 116000
+    },
+    {
+     "name": "NASI PUTIH",
+     "price": 9000
+    }
+   ]
+  }
+ },
+ {
+  "id": 79,
+  "lines": [
+   "9.000",
+   "1 Crab Stick 10.000",
+   "1 Bakso Lobster",
+   "7.000",
+   "1 Sawi Putih",
+   "Enoki 8.000",
+   "1 Jamur 8.000",
+   "1 Jamur Kuping",
+   "2 Maling",
+   "12000 24.000",
+   "Nasi (MLY) 6.000",
+   "1",
+   "Subtotal 72.000",
+   "TOTAL 72.000",
+   "BCA 72.000"
+  ],
+  "truth": {
+   "total": 72000,
+   "items": [
+    {
+     "name": "Crab Stick",
+     "price": 9000
+    },
+    {
+     "name": "Bakso Lobster",
+     "price": 10000
+    },
+    {
+     "name": "Sawi Putih",
+     "price": 7000
+    },
+    {
+     "name": "Jamur Enoki",
+     "price": 8000
+    },
+    {
+     "name": "Jamur Kuping",
+     "price": 8000
+    },
+    {
+     "name": "Maling",
+     "price": 24000
+    },
+    {
+     "name": "Nasi (MLY)",
+     "price": 6000
+    }
+   ]
+  }
+ },
+ {
+  "id": 80,
+  "lines": [
+   "1 Sate Padang 25.000",
+   "1 Total 25.000",
+   "Cash 25.000"
+  ],
+  "truth": {
+   "total": 25000,
+   "items": [
+    {
+     "name": "Sate Padang",
+     "price": 25000
+    }
+   ]
+  }
+ },
+ {
+  "id": 81,
+  "lines": [
+   "1 SURIMI 29,091",
+   "1 CREAMY CHK CLS FTC 42,727",
+   "1 MIX 4FUN CHOCOLATE 19,091",
+   "1 GREEN ITSODA PITCHER 60,909",
+   "1 SC/R GRILLED STEAK 99,091",
+   "SUBTOTAL 250,909",
+   "TAX 25,091",
+   "TOTAL 276,000"
+  ],
+  "truth": {
+   "total": 276000,
+   "items": [
+    {
+     "name": "SURIMI",
+     "price": 29091
+    },
+    {
+     "name": "CREAMY CHK CLS FTC",
+     "price": 42727
+    },
+    {
+     "name": "MIX 4FUN CHOCOLATE",
+     "price": 19091
+    },
+    {
+     "name": "GREEN ITSODA PITCHER",
+     "price": 60909
+    },
+    {
+     "name": "SC/R GRILLED STEAK",
+     "price": 99091
+    }
+   ]
+  }
+ },
+ {
+  "id": 82,
+  "lines": [
+   "1 PEARL CHOCO TEA 17.000",
+   "1 GREEN TEA LYCHEE 18.000",
+   "2 TUTUP SEAL 0",
+   "2 CUP 14 OZ 0",
+   "NET Sales 35.000",
+   "6 Total 35.000",
+   "Bayar 100.000",
+   "CASH",
+   "Kembali 65.000"
+  ],
+  "truth": {
+   "total": 35000,
+   "items": [
+    {
+     "name": "PEARL CHOCO TEA",
+     "price": 17000
+    },
+    {
+     "name": "GREEN TEA LYCHEE",
+     "price": 18000
+    },
+    {
+     "name": "TUTUP SEAL",
+     "price": 0
+    },
+    {
+     "name": "CUP 14 OZ",
+     "price": 0
+    }
+   ]
+  }
+ },
+ {
+  "id": 83,
+  "lines": [
+   "1X S-Milk tea @17,000 17,000",
+   "100%",
+   "PB1: 0",
+   "Subtotal: 17,000",
+   "Total: 17,000",
+   "Cash: 17,000",
+   "CHANGE: 0"
+  ],
+  "truth": {
+   "total": 17000,
+   "items": [
+    {
+     "name": "S-Milk tea",
+     "price": 17000
+    }
+   ]
+  }
+ },
+ {
+  "id": 84,
+  "lines": [
+   "1 x HAZELNUT CHOCO MT (R) 24,000",
+   "PEARL (R) 4,000",
+   "1 x HAZELNUT CHOCO MT (R) 24,000",
+   "SUB TOTAL 52,000",
+   "TOTAL SALES 52,000",
+   "TOTAL ITEMS 2",
+   "DEBIT BCA 52,000"
+  ],
+  "truth": {
+   "total": 52000,
+   "items": [
+    {
+     "name": "HAZELNUT CHOCO MT (R)",
+     "price": 24000
+    },
+    {
+     "name": "HAZELNUT CHOCO MT (R)",
+     "price": 24000
+    }
+   ]
+  }
+ },
+ {
+  "id": 85,
+  "lines": [
+   "1 Peanut & Cheese 13,636",
+   "SubTotal: 13,636",
+   "PB1: 1,364",
+   "Total: 15,000",
+   "cash: 20,000",
+   "Change: 5,000"
+  ],
+  "truth": {
+   "total": 15000,
+   "items": [
+    {
+     "name": "Peanut & Cheese",
+     "price": 13636
+    }
+   ]
+  }
+ },
+ {
+  "id": 86,
+  "lines": [
+   "LEMONADE22OZ",
+   "1 26,000 26,000",
+   "SUB TOTAL 26,000",
+   "GRAND TOTAL 26,000",
+   "OVO0176 26,000",
+   "CHANGE DUE 0"
+  ],
+  "truth": {
+   "total": 26000,
+   "items": [
+    {
+     "name": "LEMONADE22OZ",
+     "price": 26000
+    }
+   ]
+  }
+ },
+ {
+  "id": 87,
+  "lines": [
+   "1X M-Passion Fruit Mac @29,000 29,000",
+   "25%",
+   "Less Ice",
+   "PB1: 0",
+   "Subtotal: 29,000",
+   "Total: 29,000",
+   "Cash: 30,000",
+   "CHANGE: 1,000"
+  ],
+  "truth": {
+   "total": 29000,
+   "items": [
+    {
+     "name": "M-Passion Fruit Mac",
+     "price": 29000
+    }
+   ]
+  }
+ },
+ {
+  "id": 88,
+  "lines": [
+   "1 PAKET BER4 UP3 154,545",
+   "1 BREAD N CHEESE DEL",
+   "1 TUNA DEL",
+   "1 CRABSTICK FUSILLI DEL",
+   "1 LEMON TEA HANGAT DEL",
+   "1 BLACKCURRANT DEL",
+   "1 SC/P THOUSAND IS DEL",
+   "1 SCSC/P BBQ BEEF DEL",
+   "1 CR/P BEEF MAYO DEL",
+   "1 SUNRISE ITALIAN SODA",
+   "1 SUNRISE ITALIAN SODA",
+   "SUBTOTAL 154,545",
+   "TAX 15,455",
+   "TOTAL 170,000"
+  ],
+  "truth": {
+   "total": 170000,
+   "items": [
+    {
+     "name": "PAKET BER4 UP3",
+     "price": 154545
+    }
+   ]
+  }
+ },
+ {
+  "id": 89,
+  "lines": [
+   "1023- Chocochip & Walnut",
+   "29.000 x1 29.000",
+   "6001- Plastic Bag Small",
+   "0 x1 0",
+   "Total Item: 2",
+   "Total. 29.000",
+   "Cash",
+   "Tendered: 100.000",
+   "Change: 71.000"
+  ],
+  "truth": {
+   "total": 29000,
+   "items": [
+    {
+     "name": "Chocochip & Walnut",
+     "price": 29000
+    },
+    {
+     "name": "Plastic Bag Small",
+     "price": 0
+    }
+   ]
+  }
+ },
+ {
+  "id": 90,
+  "lines": [
+   "REGULAR 2 35000.00 70000.00",
+   "Total Due 70000.00",
+   "OFFLINE PROMO 70000.00",
+   "Change 0.00"
+  ],
+  "truth": {
+   "total": 70000,
+   "items": [
+    {
+     "name": "REGULAR",
+     "price": 70000
+    }
+   ]
+  }
+ },
+ {
+  "id": 91,
+  "lines": [
+   "K7 1217 39,091",
+   "ADD CHICKEN BOX 909",
+   "Subtotal 40,000",
+   "PB1 (10%) 4,000",
+   "Total 44,000",
+   "Cash Rp. 50,000",
+   "Change Rp. 6,000"
+  ],
+  "truth": {
+   "total": 44000,
+   "items": [
+    {
+     "name": "K7 1217",
+     "price": 39091
+    }
+   ]
+  }
+ },
+ {
+  "id": 92,
+  "lines": [
+   "1 <FC Winger HC 20,000",
+   "1 CHARGE TA 909",
+   "Sub Total 20,909",
+   "P.Rest 10 % 2,091",
+   "23,000",
+   "Total",
+   "Cash 25,000",
+   "Kembali 2,000",
+   "2 Items,"
+  ],
+  "truth": {
+   "total": 23000,
+   "items": [
+    {
+     "name": "<FC Winger HC",
+     "price": 20000
+    },
+    {
+     "name": "CHARGE TA",
+     "price": 909
+    }
+   ]
+  }
+ },
+ {
+  "id": 93,
+  "lines": [
+   "1 PAKET BER4",
+   "138,182",
+   "1 BREAD N CHEESE DEL",
+   "1 BREAD N CHEESE DEL",
+   "1 CRABSTICK FUSILLI DEL",
+   "1 LIME SQUASH DEL",
+   "1 LIME SQUASH DEL",
+   "1 P/P SPICY TUNA DEL",
+   "1 P/P THUOSAND ISL DEL",
+   "1 P/P BEEF CORN",
+   "1 SUNRISE ITALIAN SODA",
+   "1 LIPTON ICE TEA DEL",
+   "50% CHICKEN ROYAL 18,182",
+   "1",
+   "SUBTOTAL 156,364",
+   "TAX 15,636",
+   "TOTAL 172,000"
+  ],
+  "truth": {
+   "total": 172000,
+   "items": [
+    {
+     "name": "PAKET BER4",
+     "price": 138182
+    },
+    {
+     "name": "50% CHICKEN ROYAL",
+     "price": 18182
+    }
+   ]
+  }
+ },
+ {
+  "id": 94,
+  "lines": [
+   "Shrimp Scampi 69.000",
+   "1 Emily's",
+   "Fettucine",
+   "SUB TOTAL 69.000",
+   "DISCOUNT 0",
+   "SERVICE 3.795",
+   "OTHERS 7.280",
+   "ROUNDING +25",
+   "GRAN D TOTAL 80.100",
+   "TADA EGIFT 80.100",
+   "CHANGES",
+   "0"
+  ],
+  "truth": {
+   "total": 80100,
+   "items": [
+    {
+     "name": "Emily's Shrimp Scampi Fettucine",
+     "price": 69000
+    }
+   ]
+  }
+ },
+ {
+  "id": 95,
+  "lines": [
+   "1 SAYAP 13,636",
+   "1 PAHA BAWAH 13,636",
+   "Subtotal 27,272",
+   "P. Resto 10% 2,700",
+   "2 Total 30,000",
+   "Tendered 50,000",
+   "Kembali 20,000"
+  ],
+  "truth": {
+   "total": 30000,
+   "items": [
+    {
+     "name": "SAYAP",
+     "price": 13636
+    },
+    {
+     "name": "PAHA BAWAH",
+     "price": 13636
+    }
+   ]
+  }
+ },
+ {
+  "id": 96,
+  "lines": [
+   "13,636",
+   "1 Choco Cheese",
+   "Car -2,045",
+   "Exclusive Member",
+   "SubTotal: 13,636",
+   "Discount: -2,045",
+   "PB1: 1,159",
+   "Total: 12,750",
+   "cash: 12,750"
+  ],
+  "truth": {
+   "total": 12750,
+   "items": []
+  }
+ },
+ {
+  "id": 97,
+  "lines": [
+   "(L) 25.000",
+   "1 Lemon Tea",
+   "25.000",
+   "TOTAL",
+   "CASH 30.000",
+   "CHANGED 5.000"
+  ],
+  "truth": {
+   "total": 25000,
+   "items": [
+    {
+     "name": "Lemon Tea (L)",
+     "price": 25000
+    }
+   ]
+  }
+ },
+ {
+  "id": 98,
+  "lines": [
+   "Hulk Topper Package 100.000",
+   "1",
+   "100.000",
+   "TOTAL",
+   "CASH 100.000",
+   "CHANGED 0"
+  ],
+  "truth": {
+   "total": 100000,
+   "items": [
+    {
+     "name": "Hulk Topper Package",
+     "price": 100000
+    }
+   ]
+  }
+ },
+ {
+  "id": 99,
+  "lines": [
+   "Giant Squid x1 Rp. 39.000",
+   "C.Finishing - Cut Rp. 0",
+   "B.Spicy Level - Extreme Hot Rp. 0",
+   "A.Flavour- Salt & Pepper Rp. 0",
+   "Subtotal Rp. 39.000",
+   "Total Rp. 39.000",
+   "Cash",
+   "Rp. 50.000",
+   "Change",
+   "Rp. 11.000"
+  ],
+  "truth": {
+   "total": 39000,
+   "items": [
+    {
+     "name": "Giant Squid",
+     "price": 39000
+    }
+   ]
+  }
+ }
+]

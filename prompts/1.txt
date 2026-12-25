@@ -1,0 +1,1 @@
+You get the text of a shop receipt. List the items that were bought, each with its name and the price of its line, and the total that had to be paid. Copy names and amounts exactly as they are written. Answer in JSON.
