@@ -1,0 +1,4635 @@
+{
+ "rules": [
+  {
+   "id": 20,
+   "seconds": 0.0011,
+   "total": 16500,
+   "items": [
+    {
+     "name": "JAMUR",
+     "price": 10000
+    },
+    {
+     "name": "TAHU",
+     "price": 5000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 21,
+   "seconds": 0.0001,
+   "total": 224908,
+   "items": [
+    {
+     "name": "Mango Lemon Tea",
+     "price": 29090
+    },
+    {
+     "name": "Sliders Set",
+     "price": 113636
+    },
+    {
+     "name": "Chicken Vege Rice Bowl",
+     "price": 86363
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 3,
+    "missed": 1,
+    "wrong": 0,
+    "whole": false
+   }
+  },
+  {
+   "id": 22,
+   "seconds": 0.0001,
+   "total": 308000,
+   "items": [
+    {
+     "name": "RedVelvet Nutella",
+     "price": 280000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 23,
+   "seconds": 0.0,
+   "total": 20000,
+   "items": [
+    {
+     "name": "BUBBLE GUM",
+     "price": 18182
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 24,
+   "seconds": 0.0002,
+   "total": 80500,
+   "items": [
+    {
+     "name": "PAIN AU CHOCOLATE",
+     "price": 11000
+    },
+    {
+     "name": "CHOCO CUSTARD PASTRY",
+     "price": 12000
+    },
+    {
+     "name": "MILK PASTRY ROLL",
+     "price": 9000
+    },
+    {
+     "name": "REAL CHEESE INSIDE BREAD",
+     "price": 13500
+    },
+    {
+     "name": "SAUSAGE BREAD",
+     "price": 15000
+    },
+    {
+     "name": "HAM CHEESE FLAT BREAD",
+     "price": 20000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 6,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 25,
+   "seconds": 0.0002,
+   "total": 207900,
+   "items": [
+    {
+     "name": "1Prs Sop Sui Jiao",
+     "price": 33000
+    },
+    {
+     "name": "1Prs Ha Kaou Udng",
+     "price": 28000
+    },
+    {
+     "name": "1Prs Sio May Kpting",
+     "price": 23500
+    },
+    {
+     "name": "1Prs Siomay Kmbinasi",
+     "price": 23000
+    },
+    {
+     "name": "1Prs Leng Hong Kien",
+     "price": 30000
+    },
+    {
+     "name": "1Prs Mie Kgkung Trsi",
+     "price": 35500
+    },
+    {
+     "name": "1Gls Es Teh Tawar",
+     "price": 7000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 0,
+    "missed": 7,
+    "wrong": 7,
+    "whole": false
+   }
+  },
+  {
+   "id": 26,
+   "seconds": 0.0002,
+   "total": 35000,
+   "items": [
+    {
+     "name": "NASI MERAH/PUTIH",
+     "price": 5000
+    },
+    {
+     "name": "SAYUR",
+     "price": 8000
+    },
+    {
+     "name": "KERUPUK/SAMBEL",
+     "price": 2000
+    },
+    {
+     "name": "AYAM",
+     "price": 14000
+    },
+    {
+     "name": "MINUMAN KEMASAN/REFILL",
+     "price": 6000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 5,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 27,
+   "seconds": 0.0001,
+   "total": 17999,
+   "items": [
+    {
+     "name": "THAI ICED TEA (L)",
+     "price": 16363
+    },
+    {
+     "name": "Jumlah Item",
+     "price": 1
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 28,
+   "seconds": 0.0001,
+   "total": 22000,
+   "items": [
+    {
+     "name": "ELEPHANT READ BEAN",
+     "price": 12000
+    },
+    {
+     "name": "chapsal twister donnut",
+     "price": 10000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 29,
+   "seconds": 0.0,
+   "total": null,
+   "items": [
+    {
+     "name": "Sabun Beras",
+     "price": 1
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 0,
+    "missed": 1,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 30,
+   "seconds": 0.0001,
+   "total": 21000,
+   "items": [
+    {
+     "name": "REDBEAN BRE/D",
+     "price": 9000
+    },
+    {
+     "name": "FRANKFRUT S/USAGE ROLL",
+     "price": 12000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 31,
+   "seconds": 0.0,
+   "total": 24000,
+   "items": [
+    {
+     "name": "PREMIUM TOAST PAN BREAD",
+     "price": 24000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 32,
+   "seconds": 0.0,
+   "total": 6000,
+   "items": [
+    {
+     "name": "Nasi (MLY)",
+     "price": 6000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 33,
+   "seconds": 0.0001,
+   "total": 57500,
+   "items": [
+    {
+     "name": "GRAINS PAN BREAD",
+     "price": 20500
+    },
+    {
+     "name": "ICED HIBISCUS LYCHEE TEA",
+     "price": 37000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 34,
+   "seconds": 0.0001,
+   "total": 283338,
+   "items": [
+    {
+     "name": "GRILLED BABY POTATO (R",
+     "price": 50500
+    },
+    {
+     "name": "TRUFFLE CREAM",
+     "price": 76000
+    },
+    {
+     "name": "CARBONARA",
+     "price": 70500
+    },
+    {
+     "name": "ORIGINAL BREWED TEA",
+     "price": 46000
+    },
+    {
+     "name": "SUBTTL",
+     "price": 243000
+    },
+    {
+     "name": "SVC CHG 6%",
+     "price": 14580
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 4,
+    "missed": 0,
+    "wrong": 2,
+    "whole": false
+   }
+  },
+  {
+   "id": 35,
+   "seconds": 0.0001,
+   "total": 304326,
+   "items": [
+    {
+     "name": "PEPPER MEATBALL",
+     "price": 76500
+    },
+    {
+     "name": "QUARTO FORMANGGI PASTA",
+     "price": 82500
+    },
+    {
+     "name": "TEA WITH CRUMBLE",
+     "price": 56000
+    },
+    {
+     "name": "ORIGINAL BREWED TEA",
+     "price": 46000
+    },
+    {
+     "name": "SUBTTL",
+     "price": 261000
+    },
+    {
+     "name": "SVC CHG 6%",
+     "price": 15660
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 2,
+    "wrong": 4,
+    "whole": false
+   }
+  },
+  {
+   "id": 36,
+   "seconds": 0.0001,
+   "total": 18999,
+   "items": [
+    {
+     "name": "Soft Ori 3 Top",
+     "price": 17272
+    },
+    {
+     "name": "Oreo",
+     "price": 0
+    },
+    {
+     "name": "Top Oreo",
+     "price": 0
+    },
+    {
+     "name": "Banana",
+     "price": 0
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 3,
+    "whole": false
+   }
+  },
+  {
+   "id": 37,
+   "seconds": 0.0001,
+   "total": 70000,
+   "items": [
+    {
+     "name": "Ice Lemon Tea",
+     "price": 13636
+    },
+    {
+     "name": "Gyro Platter - Regular",
+     "price": 50000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 1,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 38,
+   "seconds": 0.0001,
+   "total": 20000,
+   "items": [
+    {
+     "name": "TT",
+     "price": 20000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 39,
+   "seconds": 0.0002,
+   "total": 97900,
+   "items": [
+    {
+     "name": "PKT TELOR/PERKEDEL",
+     "price": 26000
+    },
+    {
+     "name": "TERONG",
+     "price": 12000
+    },
+    {
+     "name": "PARU",
+     "price": 23000
+    },
+    {
+     "name": "SBL GR ATI/AMPLA",
+     "price": 20000
+    },
+    {
+     "name": "NESTLE 330 ML",
+     "price": 8000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 5,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 40,
+   "seconds": 0.0001,
+   "total": 379500,
+   "items": [
+    {
+     "name": "Gojek Chicken",
+     "price": 95000
+    },
+    {
+     "name": "Gojek Chicken",
+     "price": 180000
+    },
+    {
+     "name": "Gojek French",
+     "price": 70000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 0,
+    "missed": 3,
+    "wrong": 3,
+    "whole": false
+   }
+  },
+  {
+   "id": 41,
+   "seconds": 0.0003,
+   "total": null,
+   "items": [
+    {
+     "name": "SOGOGI JAPCHAE",
+     "price": 150000
+    },
+    {
+     "name": "GONG GIBAB",
+     "price": 105000
+    },
+    {
+     "name": "CHULPAN CHEESE",
+     "price": 230000
+    },
+    {
+     "name": "CREAM TEOK PO KI",
+     "price": 95000
+    },
+    {
+     "name": "EL KEUN",
+     "price": 120000
+    },
+    {
+     "name": "CHAM KKOT SAL",
+     "price": 620000
+    },
+    {
+     "name": "U SAM GYEOP",
+     "price": 290000
+    },
+    {
+     "name": "U SEOL",
+     "price": 390000
+    },
+    {
+     "name": "U SAM GYEOP",
+     "price": 0
+    },
+    {
+     "name": "ICE COFFE MIX",
+     "price": 0
+    },
+    {
+     "name": "ICE BLACK COFFE",
+     "price": 0
+    }
+   ],
+   "score": {
+    "total right": false,
+    "total wrong": false,
+    "total missing": true,
+    "right": 8,
+    "missed": 3,
+    "wrong": 3,
+    "whole": false
+   }
+  },
+  {
+   "id": 42,
+   "seconds": 0.0002,
+   "total": 53000,
+   "items": [
+    {
+     "name": "STIX CINNAMON",
+     "price": 19000
+    },
+    {
+     "name": "CINNAMON SUGAR",
+     "price": 17000
+    },
+    {
+     "name": "TRIPPLE CHEESE",
+     "price": 17000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 3,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 43,
+   "seconds": 0.0001,
+   "total": 278000,
+   "items": [
+    {
+     "name": "ROTI UNYIL",
+     "price": 272000
+    },
+    {
+     "name": "PAPER BAG BESAR",
+     "price": 6000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 44,
+   "seconds": 0.0001,
+   "total": 17999,
+   "items": [
+    {
+     "name": "THAI ICED TEA (L)",
+     "price": 16363
+    },
+    {
+     "name": "Jumlah Item",
+     "price": 1
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 45,
+   "seconds": 0.0001,
+   "total": 287760,
+   "items": [
+    {
+     "name": "AOP Seafood",
+     "price": 85000
+    },
+    {
+     "name": "Omurice Katsu Curry",
+     "price": 95000
+    },
+    {
+     "name": "Earl Gray Tea",
+     "price": 35000
+    },
+    {
+     "name": "Hot Tea",
+     "price": 25000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 4,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 46,
+   "seconds": 0.0,
+   "total": 22000,
+   "items": [
+    {
+     "name": "MARBLE CASTELA",
+     "price": 22000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 47,
+   "seconds": 0.0001,
+   "total": 42000,
+   "items": [
+    {
+     "name": "Seaweed Chicken",
+     "price": 42000
+    },
+    {
+     "name": "- Sedang",
+     "price": 0
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 48,
+   "seconds": 0.0001,
+   "total": 61500,
+   "items": [
+    {
+     "name": "SB 1 OR",
+     "price": 28636
+    },
+    {
+     "name": "Chokocha Flt",
+     "price": 13636
+    },
+    {
+     "name": "Bbq Bento",
+     "price": 13636
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 3,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 49,
+   "seconds": 0.0001,
+   "total": null,
+   "items": [
+    {
+     "name": "Nasi CampurBali",
+     "price": 22000
+    },
+    {
+     "name": "SubTTL",
+     "price": 74000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 0,
+    "missed": 2,
+    "wrong": 2,
+    "whole": false
+   }
+  },
+  {
+   "id": 50,
+   "seconds": 0.0,
+   "total": 26000,
+   "items": [
+    {
+     "name": "CHOCOLATE ECLAIR",
+     "price": 26000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 51,
+   "seconds": 0.0001,
+   "total": 57200,
+   "items": [
+    {
+     "name": "Round Wagyu (1gr)",
+     "price": 47200
+    },
+    {
+     "name": "Wagyu Rice Box",
+     "price": 10000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 52,
+   "seconds": 0.0001,
+   "total": 56000,
+   "items": [
+    {
+     "name": "KENTHIR",
+     "price": 42000
+    },
+    {
+     "name": "KOL GORENG",
+     "price": 6000
+    },
+    {
+     "name": "TEH MANIS",
+     "price": 8000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 1,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 53,
+   "seconds": 0.0001,
+   "total": 31000,
+   "items": [
+    {
+     "name": "Large",
+     "price": 11000
+    },
+    {
+     "name": "*Rhum",
+     "price": 0
+    },
+    {
+     "name": "Pastry Keju",
+     "price": 20000
+    },
+    {
+     "name": "*Plastik kcl",
+     "price": 0
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 1,
+    "wrong": 3,
+    "whole": false
+   }
+  },
+  {
+   "id": 54,
+   "seconds": 0.0001,
+   "total": 40000,
+   "items": [
+    {
+     "name": "4003-Blueberry Fuji",
+     "price": 40000
+    },
+    {
+     "name": "6001-Plastic Bag Small",
+     "price": 0
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 55,
+   "seconds": 0.0001,
+   "total": 60000,
+   "items": [
+    {
+     "name": "Cha Keaw L...",
+     "price": 60000
+    },
+    {
+     "name": "Cha Keaw L...",
+     "price": 60000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 56,
+   "seconds": 0.0,
+   "total": 20000,
+   "items": [
+    {
+     "name": "Thai Iced T. .x1",
+     "price": 20000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 57,
+   "seconds": 0.0001,
+   "total": 288585,
+   "items": [
+    {
+     "name": "SEAFOOD MARINARA",
+     "price": 85000
+    },
+    {
+     "name": "CREAMY MARINARA SALMON",
+     "price": 85500
+    },
+    {
+     "name": "LYCHEE ICE TEA",
+     "price": 77000
+    },
+    {
+     "name": "SUBTTL",
+     "price": 247500
+    },
+    {
+     "name": "SUC CHG 6%",
+     "price": 14850
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 3,
+    "missed": 0,
+    "wrong": 2,
+    "whole": false
+   }
+  },
+  {
+   "id": 58,
+   "seconds": 0.0,
+   "total": 25000,
+   "items": [
+    {
+     "name": "Viet Milk Coffee",
+     "price": 25000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 59,
+   "seconds": 0.0002,
+   "total": 664329,
+   "items": [
+    {
+     "name": "XLB Org Pork",
+     "price": 78000
+    },
+    {
+     "name": "Sicito Babi",
+     "price": 65000
+    },
+    {
+     "name": "Hotplate Tahu",
+     "price": 58000
+    },
+    {
+     "name": "DF Fish Fillet Garlc",
+     "price": 108000
+    },
+    {
+     "name": "LM Pork Belly",
+     "price": 88000
+    },
+    {
+     "name": "Siew Mai",
+     "price": 38800
+    },
+    {
+     "name": "Kwan Yin Cup",
+     "price": 50000
+    },
+    {
+     "name": "Herbal Jelly",
+     "price": 38000
+    },
+    {
+     "name": "Onde-Onde",
+     "price": 38000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 8,
+    "missed": 1,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 60,
+   "seconds": 0.0,
+   "total": 180000,
+   "items": [
+    {
+     "name": "VANILLA CHOCO HEART CAKE",
+     "price": 180000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 61,
+   "seconds": 0.0001,
+   "total": 1800,
+   "items": [
+    {
+     "name": "Populaire Chocolate",
+     "price": 4500
+    },
+    {
+     "name": "Paddle Pop Choco Magma",
+     "price": 3000
+    }
+   ],
+   "score": {
+    "total right": false,
+    "total wrong": true,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": false
+   }
+  },
+  {
+   "id": 62,
+   "seconds": 0.0001,
+   "total": 62000,
+   "items": [
+    {
+     "name": "French Fries",
+     "price": 10909
+    },
+    {
+     "name": "Cheese Burger",
+     "price": 36364
+    },
+    {
+     "name": "Milo",
+     "price": 9091
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 3,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 63,
+   "seconds": 0.0001,
+   "total": 56800,
+   "items": [
+    {
+     "name": "ISI CAMPUR",
+     "price": 43636
+    },
+    {
+     "name": "A.MINERAL BOTOL",
+     "price": 8000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 64,
+   "seconds": 0.0,
+   "total": 20000,
+   "items": [
+    {
+     "name": "WHOLE WHEAT PAN BREAD",
+     "price": 20000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 65,
+   "seconds": 0.0001,
+   "total": 54600,
+   "items": [
+    {
+     "name": "BASO TAHU",
+     "price": 43636
+    },
+    {
+     "name": "NASI PUTIH",
+     "price": 6000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 66,
+   "seconds": 0.0,
+   "total": null,
+   "items": [
+    {
+     "name": "AIR MINERAL",
+     "price": 7000
+    },
+    {
+     "name": "TL",
+     "price": 7000
+    }
+   ],
+   "score": {
+    "total right": false,
+    "total wrong": false,
+    "total missing": true,
+    "right": 1,
+    "missed": 0,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 67,
+   "seconds": 0.0001,
+   "total": 76000,
+   "items": [
+    {
+     "name": "PAKET BER2",
+     "price": 69091
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 68,
+   "seconds": 0.0,
+   "total": 26000,
+   "items": [
+    {
+     "name": "Honey Mandarin",
+     "price": 26000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 69,
+   "seconds": 0.0001,
+   "total": null,
+   "items": [
+    {
+     "name": "SOTO MEDAN+NASI",
+     "price": 59500
+    },
+    {
+     "name": "GADO-GADO",
+     "price": 34500
+    },
+    {
+     "name": "SOTO BETAWI + NASI",
+     "price": 57500
+    }
+   ],
+   "score": {
+    "total right": false,
+    "total wrong": false,
+    "total missing": true,
+    "right": 3,
+    "missed": 0,
+    "wrong": 0,
+    "whole": false
+   }
+  },
+  {
+   "id": 70,
+   "seconds": 0.0001,
+   "total": 121798,
+   "items": [
+    {
+     "name": "KaraageCurryTeishoku",
+     "price": 69000
+    },
+    {
+     "name": "Lemon Plate",
+     "price": 19000
+    },
+    {
+     "name": "Ocha Hot",
+     "price": 15000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 3,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 71,
+   "seconds": 0.0001,
+   "total": 20000,
+   "items": [
+    {
+     "name": "Dum Dum Thai Coffee",
+     "price": 19000
+    },
+    {
+     "name": "Ice",
+     "price": 1000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 72,
+   "seconds": 0.0001,
+   "total": 36000,
+   "items": [
+    {
+     "name": "STIX CINNAMON",
+     "price": 19000
+    },
+    {
+     "name": "TRIPPLE CHEESE",
+     "price": 17000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 73,
+   "seconds": 0.0,
+   "total": 20000,
+   "items": [
+    {
+     "name": "ICED TT",
+     "price": 20000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 74,
+   "seconds": 0.0,
+   "total": 20000,
+   "items": [
+    {
+     "name": "THAI ICED TEA",
+     "price": 20000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 75,
+   "seconds": 0.0001,
+   "total": 66500,
+   "items": [
+    {
+     "name": "KFC Winger HC",
+     "price": 40000
+    },
+    {
+     "name": "Ori Bento",
+     "price": 13636
+    },
+    {
+     "name": "Mango Float",
+     "price": 5909
+    },
+    {
+     "name": "F.Wngr GES-HC",
+     "price": 0
+    },
+    {
+     "name": "CHARGE TA",
+     "price": 909
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 5,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 76,
+   "seconds": 0.0001,
+   "total": 99000,
+   "items": [
+    {
+     "name": "Enting2 Dua Bandeng Ori",
+     "price": 31000
+    },
+    {
+     "name": "TAHU BAKSO Grg Ayam VC [biji",
+     "price": 68000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 77,
+   "seconds": 0.0001,
+   "total": 58000,
+   "items": [
+    {
+     "name": "*2 Cheese Tart",
+     "price": 58000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 0,
+    "missed": 1,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 78,
+   "seconds": 0.0001,
+   "total": 177870,
+   "items": [
+    {
+     "name": "Mineral Water",
+     "price": 0
+    },
+    {
+     "name": "Teh Tawar Dingin",
+     "price": 11000
+    },
+    {
+     "name": "Soto Betawi",
+     "price": 116000
+    },
+    {
+     "name": "NASI PUTIH",
+     "price": 9000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 3,
+    "missed": 1,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 79,
+   "seconds": 0.0002,
+   "total": 72000,
+   "items": [
+    {
+     "name": "Crab Stick",
+     "price": 10000
+    },
+    {
+     "name": "Bakso Lobster",
+     "price": 7000
+    },
+    {
+     "name": "Enoki",
+     "price": 8000
+    },
+    {
+     "name": "Jamur",
+     "price": 8000
+    },
+    {
+     "name": "Maling",
+     "price": 24000
+    },
+    {
+     "name": "Nasi (MLY)",
+     "price": 6000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 5,
+    "wrong": 4,
+    "whole": false
+   }
+  },
+  {
+   "id": 80,
+   "seconds": 0.0,
+   "total": 25000,
+   "items": [
+    {
+     "name": "Sate Padang",
+     "price": 25000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 81,
+   "seconds": 0.0001,
+   "total": 276000,
+   "items": [
+    {
+     "name": "SURIMI",
+     "price": 29091
+    },
+    {
+     "name": "CREAMY CHK CLS FTC",
+     "price": 42727
+    },
+    {
+     "name": "MIX 4FUN CHOCOLATE",
+     "price": 19091
+    },
+    {
+     "name": "GREEN ITSODA PITCHER",
+     "price": 60909
+    },
+    {
+     "name": "SC/R GRILLED STEAK",
+     "price": 99091
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 5,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 82,
+   "seconds": 0.0001,
+   "total": 35000,
+   "items": [
+    {
+     "name": "PEARL CHOCO TEA",
+     "price": 17000
+    },
+    {
+     "name": "GREEN TEA LYCHEE",
+     "price": 18000
+    },
+    {
+     "name": "TUTUP SEAL",
+     "price": 0
+    },
+    {
+     "name": "CUP 14 OZ",
+     "price": 0
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 4,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 83,
+   "seconds": 0.0001,
+   "total": 17000,
+   "items": [
+    {
+     "name": "S-Milk tea",
+     "price": 17000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 84,
+   "seconds": 0.0001,
+   "total": 52000,
+   "items": [
+    {
+     "name": "HAZELNUT CHOCO MT (R)",
+     "price": 24000
+    },
+    {
+     "name": "PEARL (R)",
+     "price": 4000
+    },
+    {
+     "name": "HAZELNUT CHOCO MT (R)",
+     "price": 24000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 85,
+   "seconds": 0.0,
+   "total": 15000,
+   "items": [
+    {
+     "name": "Peanut & Cheese",
+     "price": 13636
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 86,
+   "seconds": 0.0,
+   "total": 26000,
+   "items": [
+    {
+     "name": "LEMONADE22OZ",
+     "price": 26000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 87,
+   "seconds": 0.0001,
+   "total": 29000,
+   "items": [
+    {
+     "name": "M-Passion Fruit Mac",
+     "price": 29000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 88,
+   "seconds": 0.0002,
+   "total": 170000,
+   "items": [
+    {
+     "name": "PAKET BER4 UP3",
+     "price": 154545
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 89,
+   "seconds": 0.0001,
+   "total": 29000,
+   "items": [
+    {
+     "name": "1023- Chocochip & Walnut",
+     "price": 29000
+    },
+    {
+     "name": "6001- Plastic Bag Small",
+     "price": 0
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 0,
+    "missed": 2,
+    "wrong": 2,
+    "whole": false
+   }
+  },
+  {
+   "id": 90,
+   "seconds": 0.0,
+   "total": 70000,
+   "items": [
+    {
+     "name": "REGULAR",
+     "price": 70000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 91,
+   "seconds": 0.0001,
+   "total": 44000,
+   "items": [
+    {
+     "name": "ADD CHICKEN BOX",
+     "price": 909
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 0,
+    "missed": 1,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 92,
+   "seconds": 0.0001,
+   "total": null,
+   "items": [
+    {
+     "name": "<FC Winger HC",
+     "price": 20000
+    },
+    {
+     "name": "CHARGE TA",
+     "price": 909
+    }
+   ],
+   "score": {
+    "total right": false,
+    "total wrong": false,
+    "total missing": true,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": false
+   }
+  },
+  {
+   "id": 93,
+   "seconds": 0.0002,
+   "total": 172000,
+   "items": [
+    {
+     "name": "PAKET BER4",
+     "price": 138182
+    },
+    {
+     "name": "50% CHICKEN ROYAL",
+     "price": 18182
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 94,
+   "seconds": 0.0001,
+   "total": 80100,
+   "items": [
+    {
+     "name": "Shrimp Scampi",
+     "price": 69000
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 0,
+    "missed": 1,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 95,
+   "seconds": 0.0001,
+   "total": 30000,
+   "items": [
+    {
+     "name": "SAYAP",
+     "price": 13636
+    },
+    {
+     "name": "PAHA BAWAH",
+     "price": 13636
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 96,
+   "seconds": 0.0001,
+   "total": 12750,
+   "items": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 0,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 97,
+   "seconds": 0.0,
+   "total": null,
+   "items": [
+    {
+     "name": "Lemon Tea",
+     "price": 25000
+    }
+   ],
+   "score": {
+    "total right": false,
+    "total wrong": false,
+    "total missing": true,
+    "right": 0,
+    "missed": 1,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 98,
+   "seconds": 0.0,
+   "total": null,
+   "items": [
+    {
+     "name": "Hulk Topper Package",
+     "price": 100000
+    }
+   ],
+   "score": {
+    "total right": false,
+    "total wrong": false,
+    "total missing": true,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": false
+   }
+  },
+  {
+   "id": 99,
+   "seconds": 0.0001,
+   "total": 39000,
+   "items": [
+    {
+     "name": "Giant Squid",
+     "price": 39000
+    },
+    {
+     "name": "C.Finishing - Cut",
+     "price": 0
+    },
+    {
+     "name": "B.Spicy Level - Extreme Hot",
+     "price": 0
+    },
+    {
+     "name": "A.Flavour- Salt & Pepper",
+     "price": 0
+    }
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 3,
+    "whole": false
+   }
+  }
+ ],
+ "model, prompt 2": [
+  {
+   "id": 20,
+   "seconds": 12.1838,
+   "total": 16500,
+   "items": [
+    {
+     "name": "JAMUR",
+     "price": 10000
+    },
+    {
+     "name": "TAHU",
+     "price": 5000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 21,
+   "seconds": 18.2951,
+   "total": 224908,
+   "items": [
+    {
+     "name": "Mango Lemon Tea",
+     "price": 29090
+    },
+    {
+     "name": "Sliders Set",
+     "price": 113636
+    },
+    {
+     "name": "Chicken Vege Rice Bowl",
+     "price": 86363
+    },
+    {
+     "name": "Discount BCA",
+     "price": 34363
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 3,
+    "missed": 1,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 22,
+   "seconds": 27.067,
+   "total": null,
+   "items": [
+    {
+     "name": "RedVelvet Nutella",
+     "price": 280000
+    },
+    {
+     "name": "Free Mini Candle",
+     "price": 5000
+    },
+    {
+     "name": "Large Box",
+     "price": 28000
+    }
+   ],
+   "tries": 2,
+   "person": true,
+   "faults": [
+    "The amount 5000 is not on the receipt."
+   ],
+   "score": {
+    "total right": false,
+    "total wrong": false,
+    "total missing": true,
+    "right": 1,
+    "missed": 0,
+    "wrong": 2,
+    "whole": false
+   }
+  },
+  {
+   "id": 23,
+   "seconds": 8.0093,
+   "total": 20000,
+   "items": [
+    {
+     "name": "BUBBLE GUM",
+     "price": 18182
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 24,
+   "seconds": 28.6407,
+   "total": 80500,
+   "items": [
+    {
+     "name": "PAIN AU CHOCOLATE",
+     "price": 11000
+    },
+    {
+     "name": "CHOCO CUSTARD PASTRY",
+     "price": 12000
+    },
+    {
+     "name": "MILK PASTRY ROLL",
+     "price": 9000
+    },
+    {
+     "name": "REAL CHEESE INSIDE BREAD",
+     "price": 13500
+    },
+    {
+     "name": "SAUSAGE BREAD",
+     "price": 15000
+    },
+    {
+     "name": "HAM CHEESE FLAT BREAD",
+     "price": 20000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 6,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 25,
+   "seconds": 34.9712,
+   "total": null,
+   "items": [
+    {
+     "name": "Prs Sop Sui Jiao",
+     "price": 33000
+    },
+    {
+     "name": "Prs Ha Kaou Udng",
+     "price": 28000
+    },
+    {
+     "name": "Prs Sio May Kpting",
+     "price": 23500
+    },
+    {
+     "name": "Prs Siomay Kmbinasi",
+     "price": 23000
+    },
+    {
+     "name": "Prs Leng Hong Kien",
+     "price": 30000
+    },
+    {
+     "name": "Prs Mie Kgkung Trsi",
+     "price": 35500
+    },
+    {
+     "name": "Gls Es Teh Tawar",
+     "price": 7000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": false,
+    "total wrong": false,
+    "total missing": true,
+    "right": 0,
+    "missed": 7,
+    "wrong": 7,
+    "whole": false
+   }
+  },
+  {
+   "id": 26,
+   "seconds": 22.9949,
+   "total": 35000,
+   "items": [
+    {
+     "name": "NASI MERAH/PUTIH",
+     "price": 5000
+    },
+    {
+     "name": "SAYUR",
+     "price": 4000
+    },
+    {
+     "name": "KERUPUK/SAMBEL",
+     "price": 2000
+    },
+    {
+     "name": "AYAM",
+     "price": 14000
+    },
+    {
+     "name": "MINUMAN KEMASAN/REFILL",
+     "price": 6000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 4,
+    "missed": 1,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 27,
+   "seconds": 8.5262,
+   "total": 17999,
+   "items": [
+    {
+     "name": "THAI ICED TEA (L)",
+     "price": 16363
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 28,
+   "seconds": 12.0493,
+   "total": 22000,
+   "items": [
+    {
+     "name": "ELEPHANT READ BEAN",
+     "price": 12000
+    },
+    {
+     "name": "chapsal twister donnut",
+     "price": 10000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 29,
+   "seconds": 6.9843,
+   "total": 50000,
+   "items": [
+    {
+     "name": "Sabun Beras",
+     "price": 30000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": false,
+    "total wrong": true,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": false
+   }
+  },
+  {
+   "id": 30,
+   "seconds": 12.0111,
+   "total": 21000,
+   "items": [
+    {
+     "name": "REDBEAN BRE/D",
+     "price": 9000
+    },
+    {
+     "name": "FRANKFRUT S/USAGE ROLL",
+     "price": 12000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 31,
+   "seconds": 7.5449,
+   "total": 24000,
+   "items": [
+    {
+     "name": "PREMIUM TOAST PAN BREAD",
+     "price": 24000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 32,
+   "seconds": 6.9428,
+   "total": 6000,
+   "items": [
+    {
+     "name": "Nasi (MLY)",
+     "price": 6000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 33,
+   "seconds": 12.3971,
+   "total": 57500,
+   "items": [
+    {
+     "name": "GRAINS PAN BREAD",
+     "price": 20500
+    },
+    {
+     "name": "ICED HIBISCUS LYCHEE TEA",
+     "price": 37000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 34,
+   "seconds": 19.344,
+   "total": null,
+   "items": [
+    {
+     "name": "GRILLED BABY POTATO",
+     "price": 50500
+    },
+    {
+     "name": "TRUFFLE CREAM",
+     "price": 76000
+    },
+    {
+     "name": "CARBONARA",
+     "price": 70500
+    },
+    {
+     "name": "ORIGINAL BREWED TEA",
+     "price": 46000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": false,
+    "total wrong": false,
+    "total missing": true,
+    "right": 3,
+    "missed": 1,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 35,
+   "seconds": 28.3523,
+   "total": null,
+   "items": [
+    {
+     "name": "BLACK",
+     "price": 76500
+    },
+    {
+     "name": "PEPPER MEATBALL",
+     "price": 76500
+    },
+    {
+     "name": "FORMANGGI PASTA",
+     "price": 82500
+    },
+    {
+     "name": "GREEN",
+     "price": 56000
+    },
+    {
+     "name": "TEA WITH CRUMBLE",
+     "price": 56000
+    },
+    {
+     "name": "ORIGINAL BREWED TEA",
+     "price": 46000
+    },
+    {
+     "name": "ORIGINAL BREWED TEA",
+     "price": 46000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": false,
+    "total wrong": false,
+    "total missing": true,
+    "right": 1,
+    "missed": 3,
+    "wrong": 6,
+    "whole": false
+   }
+  },
+  {
+   "id": 36,
+   "seconds": 21.1797,
+   "total": null,
+   "items": [
+    {
+     "name": "Soft Ori 3 Top",
+     "price": 17272
+    },
+    {
+     "name": "Oreo",
+     "price": 0
+    },
+    {
+     "name": "Top",
+     "price": 0
+    },
+    {
+     "name": "Top Oreo",
+     "price": 0
+    },
+    {
+     "name": "Banana",
+     "price": 0
+    },
+    {
+     "name": "Top",
+     "price": 0
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": false,
+    "total wrong": false,
+    "total missing": true,
+    "right": 1,
+    "missed": 0,
+    "wrong": 5,
+    "whole": false
+   }
+  },
+  {
+   "id": 37,
+   "seconds": 11.206,
+   "total": 70000,
+   "items": [
+    {
+     "name": "Ice Lemon Tea",
+     "price": 13636
+    },
+    {
+     "name": "Gyro Platter",
+     "price": 50000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 1,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 38,
+   "seconds": 6.7395,
+   "total": 20000,
+   "items": [
+    {
+     "name": "TT",
+     "price": 20000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 39,
+   "seconds": 27.171,
+   "total": 97900,
+   "items": [
+    {
+     "name": "PKT TELOR/PERKEDEL",
+     "price": 26000
+    },
+    {
+     "name": "TERONG",
+     "price": 12000
+    },
+    {
+     "name": "PARU",
+     "price": 23000
+    },
+    {
+     "name": "SBL GR ATI/AMPLA",
+     "price": 20000
+    },
+    {
+     "name": "NESTLE 330 ML",
+     "price": 8000
+    },
+    {
+     "name": "5.00 xITEMS",
+     "price": 8000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 5,
+    "missed": 0,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 40,
+   "seconds": 17.4058,
+   "total": null,
+   "items": [
+    {
+     "name": "Gojek Chicken",
+     "price": 95000
+    },
+    {
+     "name": "Chilli Sauce",
+     "price": 180000
+    },
+    {
+     "name": "Gojek French",
+     "price": 70000
+    },
+    {
+     "name": "Fries",
+     "price": 180000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": false,
+    "total wrong": false,
+    "total missing": true,
+    "right": 0,
+    "missed": 3,
+    "wrong": 4,
+    "whole": false
+   }
+  },
+  {
+   "id": 41,
+   "seconds": 53.5024,
+   "total": 2352460,
+   "items": [
+    {
+     "name": "SOGOGI JAPCHAE",
+     "price": 150000
+    },
+    {
+     "name": "GONG GIBAB",
+     "price": 105000
+    },
+    {
+     "name": "CHULPAN CHEESE",
+     "price": 230000
+    },
+    {
+     "name": "DAK GALBI",
+     "price": 0
+    },
+    {
+     "name": "CREAM TEOK PO KI",
+     "price": 95000
+    },
+    {
+     "name": "EL KEUN",
+     "price": 120000
+    },
+    {
+     "name": "HWANGTAE",
+     "price": 0
+    },
+    {
+     "name": "SUNDUBU(TUKBEGI)",
+     "price": 0
+    },
+    {
+     "name": "CHAM KKOT SAL",
+     "price": 620000
+    },
+    {
+     "name": "U SAM GYEOP",
+     "price": 290000
+    },
+    {
+     "name": "U SEOL",
+     "price": 390000
+    },
+    {
+     "name": "U SAM GYEOP",
+     "price": 0
+    },
+    {
+     "name": "ICE COFFE MIX",
+     "price": 0
+    },
+    {
+     "name": "ICE BLACK COFFE",
+     "price": 0
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 8,
+    "missed": 3,
+    "wrong": 6,
+    "whole": false
+   }
+  },
+  {
+   "id": 42,
+   "seconds": 16.0339,
+   "total": 53000,
+   "items": [
+    {
+     "name": "STIX CINNAMON",
+     "price": 19000
+    },
+    {
+     "name": "CINNAMON SUGAR",
+     "price": 17000
+    },
+    {
+     "name": "TRIPPLE CHEESE",
+     "price": 17000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 3,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 43,
+   "seconds": 12.0114,
+   "total": 278000,
+   "items": [
+    {
+     "name": "ROTI UNYIL",
+     "price": 272000
+    },
+    {
+     "name": "PAPER BAG BESAR",
+     "price": 6000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 44,
+   "seconds": 8.4795,
+   "total": 17999,
+   "items": [
+    {
+     "name": "THAI ICED TEA (L)",
+     "price": 16363
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 45,
+   "seconds": 17.4933,
+   "total": null,
+   "items": [
+    {
+     "name": "AOP Seafood",
+     "price": 85000
+    },
+    {
+     "name": "Omurice Katsu Curry",
+     "price": 95000
+    },
+    {
+     "name": "Earl Gray Tea",
+     "price": 35000
+    },
+    {
+     "name": "Hot Tea",
+     "price": 25000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": false,
+    "total wrong": false,
+    "total missing": true,
+    "right": 4,
+    "missed": 0,
+    "wrong": 0,
+    "whole": false
+   }
+  },
+  {
+   "id": 46,
+   "seconds": 7.2323,
+   "total": 22000,
+   "items": [
+    {
+     "name": "MARBLE CASTELA",
+     "price": 22000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 47,
+   "seconds": 10.5262,
+   "total": 42000,
+   "items": [
+    {
+     "name": "Seaweed Chicken",
+     "price": 42000
+    },
+    {
+     "name": "Sedang",
+     "price": 0
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 48,
+   "seconds": 14.6099,
+   "total": 61500,
+   "items": [
+    {
+     "name": "SB",
+     "price": 28636
+    },
+    {
+     "name": "Chokocha Flt",
+     "price": 13636
+    },
+    {
+     "name": "Bbq Bento",
+     "price": 13636
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 1,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 49,
+   "seconds": 10.7119,
+   "total": null,
+   "items": [
+    {
+     "name": "Nasi CampurBali",
+     "price": 52000
+    },
+    {
+     "name": "Lemon",
+     "price": 22000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 50,
+   "seconds": 7.3638,
+   "total": 26000,
+   "items": [
+    {
+     "name": "CHOCOLATE ECLAIR",
+     "price": 26000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 51,
+   "seconds": 11.6677,
+   "total": 57200,
+   "items": [
+    {
+     "name": "118 Round Wagyu",
+     "price": 47200
+    },
+    {
+     "name": "Wagyu Rice Box",
+     "price": 10000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 1,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 52,
+   "seconds": 14.4141,
+   "total": 56000,
+   "items": [
+    {
+     "name": "KENTHIR",
+     "price": 42000
+    },
+    {
+     "name": "KOL GORENG",
+     "price": 6000
+    },
+    {
+     "name": "TEH MANIS",
+     "price": 8000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 1,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 53,
+   "seconds": 19.2024,
+   "total": 40000,
+   "items": [
+    {
+     "name": "Large",
+     "price": 11000
+    },
+    {
+     "name": "Rhum",
+     "price": 0
+    },
+    {
+     "name": "Pastry Keju",
+     "price": 20000
+    },
+    {
+     "name": "Plastik kcl",
+     "price": 0
+    },
+    {
+     "name": "Total",
+     "price": 31000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": false,
+    "total wrong": true,
+    "total missing": false,
+    "right": 1,
+    "missed": 1,
+    "wrong": 4,
+    "whole": false
+   }
+  },
+  {
+   "id": 54,
+   "seconds": 10.5923,
+   "total": 40000,
+   "items": [
+    {
+     "name": "Blueberry Fuji",
+     "price": 40000
+    },
+    {
+     "name": "Plastic Bag Small",
+     "price": 0
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 0,
+    "missed": 2,
+    "wrong": 2,
+    "whole": false
+   }
+  },
+  {
+   "id": 55,
+   "seconds": 17.8171,
+   "total": 60000,
+   "items": [
+    {
+     "name": "Cha Keaw L...",
+     "price": 60000
+    },
+    {
+     "name": "Cha Keaw L...",
+     "price": 60000
+    },
+    {
+     "name": "BCA PAY...",
+     "price": 60000
+    },
+    {
+     "name": "EDC",
+     "price": 60000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 2,
+    "whole": false
+   }
+  },
+  {
+   "id": 56,
+   "seconds": 7.0563,
+   "total": 20000,
+   "items": [
+    {
+     "name": "Thai Iced T",
+     "price": 20000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 0,
+    "missed": 1,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 57,
+   "seconds": 15.0789,
+   "total": null,
+   "items": [
+    {
+     "name": "SEAFOOD MARINARA",
+     "price": 85000
+    },
+    {
+     "name": "CREAMY MARINARA SALMON",
+     "price": 85500
+    },
+    {
+     "name": "LYCHEE ICE TEA",
+     "price": 77000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": false,
+    "total wrong": false,
+    "total missing": true,
+    "right": 3,
+    "missed": 0,
+    "wrong": 0,
+    "whole": false
+   }
+  },
+  {
+   "id": 58,
+   "seconds": 7.0293,
+   "total": 25000,
+   "items": [
+    {
+     "name": "Viet Milk Coffee",
+     "price": 25000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 59,
+   "seconds": 35.8967,
+   "total": null,
+   "items": [
+    {
+     "name": "XLB Org Pork",
+     "price": 78000
+    },
+    {
+     "name": "Sicito Babi",
+     "price": 65000
+    },
+    {
+     "name": "Hotplate Tahu",
+     "price": 58000
+    },
+    {
+     "name": "DF Fish Fillet Garlc",
+     "price": 108000
+    },
+    {
+     "name": "LM Pork Belly",
+     "price": 88000
+    },
+    {
+     "name": "Siew Mai",
+     "price": 38800
+    },
+    {
+     "name": "Kwan Yin Cup",
+     "price": 50000
+    },
+    {
+     "name": "Herbal Jelly",
+     "price": 38000
+    },
+    {
+     "name": "Onde-Onde",
+     "price": 38000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": false,
+    "total wrong": false,
+    "total missing": true,
+    "right": 8,
+    "missed": 1,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 60,
+   "seconds": 7.9607,
+   "total": 180000,
+   "items": [
+    {
+     "name": "VANILLA CHOCO HEART CAKE",
+     "price": 180000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 61,
+   "seconds": 11.2353,
+   "total": 8250,
+   "items": [
+    {
+     "name": "Populaire Chocolate",
+     "price": 4500
+    },
+    {
+     "name": "Paddle Pop Choco Magma",
+     "price": 3000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 62,
+   "seconds": 14.7267,
+   "total": 62000,
+   "items": [
+    {
+     "name": "French Fries",
+     "price": 10909
+    },
+    {
+     "name": "Cheese Burger",
+     "price": 36364
+    },
+    {
+     "name": "Milo",
+     "price": 9091
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 3,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 63,
+   "seconds": 13.3106,
+   "total": 56800,
+   "items": [
+    {
+     "name": "ISI CAMPUR",
+     "price": 43636
+    },
+    {
+     "name": "A.MINERAL BOTOL",
+     "price": 8000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 64,
+   "seconds": 8.605,
+   "total": 20000,
+   "items": [
+    {
+     "name": "WHOLE WHEAT PAN BREAD",
+     "price": 20000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 65,
+   "seconds": 11.7131,
+   "total": 54600,
+   "items": [
+    {
+     "name": "BASO TAHU",
+     "price": 43636
+    },
+    {
+     "name": "NASI PUTIH",
+     "price": 6000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 66,
+   "seconds": 6.5718,
+   "total": 7000,
+   "items": [
+    {
+     "name": "AIR MINERAL",
+     "price": 7000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 67,
+   "seconds": 26.4194,
+   "total": 76000,
+   "items": [
+    {
+     "name": "BER2",
+     "price": 69091
+    },
+    {
+     "name": "BREAD N CHEESE",
+     "price": 69091
+    },
+    {
+     "name": "MAC N CHEESE",
+     "price": 69091
+    },
+    {
+     "name": "PEPSI",
+     "price": 69091
+    },
+    {
+     "name": "P/P THUOSAND ISL",
+     "price": 69091
+    },
+    {
+     "name": "LIPTON ICE TEA",
+     "price": 69091
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 0,
+    "missed": 1,
+    "wrong": 6,
+    "whole": false
+   }
+  },
+  {
+   "id": 68,
+   "seconds": 10.3774,
+   "total": 26000,
+   "items": [
+    {
+     "name": "X",
+     "price": 13000
+    },
+    {
+     "name": "Honey Mandarin",
+     "price": 26000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 69,
+   "seconds": 15.0466,
+   "total": null,
+   "items": [
+    {
+     "name": "SOTO MEDAN+NASI",
+     "price": 59500
+    },
+    {
+     "name": "GADO-GADO",
+     "price": 34500
+    },
+    {
+     "name": "SOTO BETAWI + NASI",
+     "price": 57500
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": false,
+    "total wrong": false,
+    "total missing": true,
+    "right": 3,
+    "missed": 0,
+    "wrong": 0,
+    "whole": false
+   }
+  },
+  {
+   "id": 70,
+   "seconds": 14.3875,
+   "total": null,
+   "items": [
+    {
+     "name": "KaraageCurryTeishoku",
+     "price": 69000
+    },
+    {
+     "name": "Lemon Plate",
+     "price": 19000
+    },
+    {
+     "name": "Ocha Hot",
+     "price": 15000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": false,
+    "total wrong": false,
+    "total missing": true,
+    "right": 3,
+    "missed": 0,
+    "wrong": 0,
+    "whole": false
+   }
+  },
+  {
+   "id": 71,
+   "seconds": 11.6886,
+   "total": 20000,
+   "items": [
+    {
+     "name": "Dum Dum Thai Coffee",
+     "price": 19000
+    },
+    {
+     "name": "Ice",
+     "price": 1000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 72,
+   "seconds": 12.4076,
+   "total": 36000,
+   "items": [
+    {
+     "name": "STIX CINNAMON",
+     "price": 19000
+    },
+    {
+     "name": "TRIPPLE CHEESE",
+     "price": 17000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 73,
+   "seconds": 6.8421,
+   "total": 20000,
+   "items": [
+    {
+     "name": "ICED TT",
+     "price": 20000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 74,
+   "seconds": 11.081,
+   "total": null,
+   "items": [
+    {
+     "name": "THAI ICED TEA",
+     "price": 20000
+    },
+    {
+     "name": "THAI ICED TEA",
+     "price": 20000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": false,
+    "total wrong": false,
+    "total missing": true,
+    "right": 1,
+    "missed": 0,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 75,
+   "seconds": 23.1676,
+   "total": 66500,
+   "items": [
+    {
+     "name": "KFC Winger HC",
+     "price": 40000
+    },
+    {
+     "name": "Ori Bento",
+     "price": 13636
+    },
+    {
+     "name": "Mango Float",
+     "price": 5909
+    },
+    {
+     "name": "F.Wngr GES-HC",
+     "price": 0
+    },
+    {
+     "name": "CHARGE TA",
+     "price": 909
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 5,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 76,
+   "seconds": 17.9029,
+   "total": 99000,
+   "items": [
+    {
+     "name": "Enting2 Dua Bandeng Ori",
+     "price": 31000
+    },
+    {
+     "name": "TAHU BAKSO Grg Ayam VC [biji",
+     "price": 68000
+    },
+    {
+     "name": "QTY 11 ITEMS 2",
+     "price": 99000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 77,
+   "seconds": 8.4379,
+   "total": 58000,
+   "items": [
+    {
+     "name": "Cheese Tart",
+     "price": 58000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 78,
+   "seconds": 38.8769,
+   "total": null,
+   "items": [
+    {
+     "name": "Mineral Water",
+     "price": 18000
+    },
+    {
+     "name": "Teh Tawar Dingin",
+     "price": 11000
+    },
+    {
+     "name": "Soto Betawi",
+     "price": 116000
+    },
+    {
+     "name": "Nasi Putih",
+     "price": 9000
+    }
+   ],
+   "tries": 2,
+   "person": true,
+   "faults": [
+    "The amount 18 000 is not on the receipt."
+   ],
+   "score": {
+    "total right": false,
+    "total wrong": false,
+    "total missing": true,
+    "right": 4,
+    "missed": 0,
+    "wrong": 0,
+    "whole": false
+   }
+  },
+  {
+   "id": 79,
+   "seconds": 64.4361,
+   "total": 72000,
+   "items": [
+    {
+     "name": "Crab Stick",
+     "price": 10000
+    },
+    {
+     "name": "Bakso Lobster",
+     "price": 7000
+    },
+    {
+     "name": "Sawi Putih",
+     "price": 8000
+    },
+    {
+     "name": "Enoki",
+     "price": 8000
+    },
+    {
+     "name": "Jamur",
+     "price": 8000
+    },
+    {
+     "name": "Jamur Kuping",
+     "price": 8000
+    },
+    {
+     "name": "Maling",
+     "price": 2000
+    },
+    {
+     "name": "Nasi (MLY)",
+     "price": 6000
+    }
+   ],
+   "tries": 2,
+   "person": true,
+   "faults": [
+    "The amount 2.000 is not on the receipt."
+   ],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 5,
+    "wrong": 6,
+    "whole": false
+   }
+  },
+  {
+   "id": 80,
+   "seconds": 7.1809,
+   "total": 25000,
+   "items": [
+    {
+     "name": "Sate Padang",
+     "price": 25000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 81,
+   "seconds": 22.7327,
+   "total": null,
+   "items": [
+    {
+     "name": "SURIMI",
+     "price": 29091
+    },
+    {
+     "name": "CREAMY CHK CLS FTC",
+     "price": 42727
+    },
+    {
+     "name": "MIX 4FUN CHOCOLATE",
+     "price": 19091
+    },
+    {
+     "name": "GREEN ITSODA PITCHER",
+     "price": 60909
+    },
+    {
+     "name": "SC/R GRILLED STEAK",
+     "price": 99091
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": false,
+    "total wrong": false,
+    "total missing": true,
+    "right": 5,
+    "missed": 0,
+    "wrong": 0,
+    "whole": false
+   }
+  },
+  {
+   "id": 82,
+   "seconds": 18.4846,
+   "total": 35000,
+   "items": [
+    {
+     "name": "PEARL CHOCO TEA",
+     "price": 17000
+    },
+    {
+     "name": "GREEN TEA LYCHEE",
+     "price": 18000
+    },
+    {
+     "name": "TUTUP SEAL",
+     "price": 0
+    },
+    {
+     "name": "CUP 14 OZ",
+     "price": 0
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 4,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 83,
+   "seconds": 8.1648,
+   "total": 17000,
+   "items": [
+    {
+     "name": "S-Milk tea",
+     "price": 17000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 84,
+   "seconds": 16.8471,
+   "total": 52000,
+   "items": [
+    {
+     "name": "HAZELNUT CHOCO MT (R)",
+     "price": 24000
+    },
+    {
+     "name": "PEARL (R)",
+     "price": 4000
+    },
+    {
+     "name": "HAZELNUT CHOCO MT (R)",
+     "price": 24000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 85,
+   "seconds": 11.297,
+   "total": 15000,
+   "items": [
+    {
+     "name": "Peanut & Cheese",
+     "price": 13636
+    },
+    {
+     "name": "PB1",
+     "price": 1364
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 86,
+   "seconds": 11.2992,
+   "total": 26000,
+   "items": [
+    {
+     "name": "LEMONADE",
+     "price": 26000
+    },
+    {
+     "name": "LEMONADE",
+     "price": 26000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 0,
+    "missed": 1,
+    "wrong": 2,
+    "whole": false
+   }
+  },
+  {
+   "id": 87,
+   "seconds": 8.434,
+   "total": 29000,
+   "items": [
+    {
+     "name": "M-Passion Fruit Mac",
+     "price": 29000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 88,
+   "seconds": 50.1705,
+   "total": 170000,
+   "items": [
+    {
+     "name": "BER4",
+     "price": 154545
+    },
+    {
+     "name": "BREAD N CHEESE DEL",
+     "price": 154545
+    },
+    {
+     "name": "TUNA DEL",
+     "price": 154545
+    },
+    {
+     "name": "CRABSTICK FUSILLI DEL",
+     "price": 154545
+    },
+    {
+     "name": "LEMON TEA HANGAT DEL",
+     "price": 154545
+    },
+    {
+     "name": "BLACKCURRANT DEL",
+     "price": 154545
+    },
+    {
+     "name": "SC/P THOUSAND IS DEL",
+     "price": 154545
+    },
+    {
+     "name": "SCSC/P BBQ BEEF DEL",
+     "price": 154545
+    },
+    {
+     "name": "CR/P BEEF MAYO DEL",
+     "price": 154545
+    },
+    {
+     "name": "SUNRISE ITALIAN SODA",
+     "price": 154545
+    },
+    {
+     "name": "SUNRISE ITALIAN SODA",
+     "price": 154545
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 0,
+    "missed": 1,
+    "wrong": 11,
+    "whole": false
+   }
+  },
+  {
+   "id": 89,
+   "seconds": 11.2628,
+   "total": 29000,
+   "items": [
+    {
+     "name": "Chocochip & Walnut",
+     "price": 29000
+    },
+    {
+     "name": "Plastic Bag Small",
+     "price": 0
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 90,
+   "seconds": 14.6495,
+   "total": 70000,
+   "items": [
+    {
+     "name": "REGULAR",
+     "price": 35000
+    },
+    {
+     "name": "REGULAR",
+     "price": 70000
+    },
+    {
+     "name": "OFFLINE PROMO",
+     "price": 70000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 2,
+    "whole": false
+   }
+  },
+  {
+   "id": 91,
+   "seconds": 8.1334,
+   "total": 44000,
+   "items": [
+    {
+     "name": "CHICKEN BOX",
+     "price": 40000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 0,
+    "missed": 1,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 92,
+   "seconds": 11.0719,
+   "total": 23000,
+   "items": [
+    {
+     "name": "FC Winger HC",
+     "price": 20000
+    },
+    {
+     "name": "CHARGE TA",
+     "price": 909
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 93,
+   "seconds": 75.3085,
+   "total": 172000,
+   "items": [
+    {
+     "name": "BER4",
+     "price": 138182
+    },
+    {
+     "name": "BREAD N CHEESE DEL",
+     "price": 138182
+    },
+    {
+     "name": "CRABSTICK FUSILLI DEL",
+     "price": 138182
+    },
+    {
+     "name": "LIME SQUASH DEL",
+     "price": 138182
+    },
+    {
+     "name": "P/P SPICY TUNA DEL",
+     "price": 138182
+    },
+    {
+     "name": "P/P THUOSAND ISL DEL",
+     "price": 138182
+    },
+    {
+     "name": "P/P BEEF CORN",
+     "price": 138182
+    },
+    {
+     "name": "SUNRISE ITALIAN SODA",
+     "price": 138182
+    },
+    {
+     "name": "LIPTON ICE TEA DEL",
+     "price": 138182
+    },
+    {
+     "name": "CHICKEN ROYAL",
+     "price": 18182
+    },
+    {
+     "name": "BREAD N CHEESE DEL",
+     "price": 138182
+    },
+    {
+     "name": "LIME SQUASH DEL",
+     "price": 138182
+    },
+    {
+     "name": "P/P SPICY TUNA DEL",
+     "price": 138182
+    },
+    {
+     "name": "P/P THUOSAND ISL DEL",
+     "price": 138182
+    },
+    {
+     "name": "P/P BEEF CORN",
+     "price": 138182
+    },
+    {
+     "name": "SUNRISE ITALIAN SODA",
+     "price": 138182
+    },
+    {
+     "name": "LIPTON ICE TEA DEL",
+     "price": 138182
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 0,
+    "missed": 2,
+    "wrong": 17,
+    "whole": false
+   }
+  },
+  {
+   "id": 94,
+   "seconds": 11.2204,
+   "total": null,
+   "items": [
+    {
+     "name": "Shrimp Scampi",
+     "price": 69000
+    },
+    {
+     "name": "Fettucine",
+     "price": 69000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": false,
+    "total wrong": false,
+    "total missing": true,
+    "right": 0,
+    "missed": 1,
+    "wrong": 2,
+    "whole": false
+   }
+  },
+  {
+   "id": 95,
+   "seconds": 11.6632,
+   "total": 30000,
+   "items": [
+    {
+     "name": "SAYAP",
+     "price": 13636
+    },
+    {
+     "name": "PAHA BAWAH",
+     "price": 13636
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 2,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 96,
+   "seconds": 13.3357,
+   "total": null,
+   "items": [
+    {
+     "name": "Choco Cheese",
+     "price": 13636
+    },
+    {
+     "name": "Car",
+     "price": 2045
+    },
+    {
+     "name": "Exclusive Member",
+     "price": 1159
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": false,
+    "total wrong": false,
+    "total missing": true,
+    "right": 0,
+    "missed": 0,
+    "wrong": 3,
+    "whole": false
+   }
+  },
+  {
+   "id": 97,
+   "seconds": 7.0741,
+   "total": 25000,
+   "items": [
+    {
+     "name": "Lemon Tea",
+     "price": 25000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 0,
+    "missed": 1,
+    "wrong": 1,
+    "whole": false
+   }
+  },
+  {
+   "id": 98,
+   "seconds": 7.667,
+   "total": 100000,
+   "items": [
+    {
+     "name": "Hulk Topper Package",
+     "price": 100000
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 0,
+    "whole": true
+   }
+  },
+  {
+   "id": 99,
+   "seconds": 17.7613,
+   "total": 39000,
+   "items": [
+    {
+     "name": "Giant Squid",
+     "price": 39000
+    },
+    {
+     "name": "C.Finishing - Cut",
+     "price": 0
+    },
+    {
+     "name": "B.Spicy Level - Extreme Hot",
+     "price": 0
+    },
+    {
+     "name": "A.Flavour- Salt & Pepper",
+     "price": 0
+    }
+   ],
+   "tries": 1,
+   "person": false,
+   "faults": [],
+   "score": {
+    "total right": true,
+    "total wrong": false,
+    "total missing": false,
+    "right": 1,
+    "missed": 0,
+    "wrong": 3,
+    "whole": false
+   }
+  }
+ ]
+}

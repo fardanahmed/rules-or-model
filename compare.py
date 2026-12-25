@@ -1,4 +1,4 @@
-"""Rules against the model on the same receipts: python compare.py <prompt> <first> <last>. The model's server has to run."""
+"""Rules against the model on the same receipts: python compare.py <validation|test> <prompt> <first> <last>. The model's server has to run."""
 import json
 import sys
 import time
@@ -7,8 +7,8 @@ import model
 import rules
 from score import score, table
 
-prompt, first, last = sys.argv[1:]
-with open('validation.json', encoding='utf-8') as file:
+part, prompt, first, last = sys.argv[1:]
+with open(f'{part}.json', encoding='utf-8') as file:
     receipts = json.load(file)[int(first) : int(last) + 1]
 ways = {'rules': rules.read, f'model, prompt {prompt}': lambda lines: model.read(lines, prompt)}
 results = {}
@@ -24,5 +24,5 @@ for way, read in ways.items():
     print(f"  seconds per receipt: median {seconds[len(seconds) // 2]}, longest {seconds[-1]}")
     if 'tries' in rows[0]:
         print(f"  asked twice {sum(row['tries'] == 2 for row in rows)}, left to a person {sum(row['person'] for row in rows)}")
-with open(f'results/prompt-{prompt}-receipts-{first}-{last}.json', 'w', encoding='utf-8', newline='\n') as file:
+with open(f'results/{part}-prompt-{prompt}-receipts-{first}-{last}.json', 'w', encoding='utf-8', newline='\n') as file:
     json.dump(results, file, ensure_ascii=False, indent=1)
